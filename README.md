@@ -1,8 +1,10 @@
 # Polaris-Dices-Bubu
 
-Dix dés en acier marin patiné pour **Foundry Virtual Tabletop v14** et **Dice So Nice 6.4.6**. Cette édition a été testée sur Foundry 14.371. Elle conserve les formes natives et les résultats du tchat.
+**Version 1.0.1** · [Télécharger le ZIP](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.0.1/Polaris-Dices-Bubu-1.0.1.zip)
 
-![Dés classiques — aperçu à plat des textures](des.png)
+Dix dés en acier marin patiné pour **Foundry Virtual Tabletop v14** et **Dice So Nice 6.4.6**. La version 1.0.1 reprend les dix dés testés en jeu sur Foundry 14.371 avec la version 1.0.0. Elle conserve les formes natives et les résultats du tchat.
+
+![Dés classiques — aperçu à plat des textures](Polaris-Dices-Bubu-des.png)
 
 ## Joueurs · Choisir vos dés
 
@@ -14,8 +16,8 @@ Dix dés en acier marin patiné pour **Foundry Virtual Tabletop v14** et **Dice 
 
 | Réglage | Valeur |
 | --- | --- |
-| Préréglages de dés (faces) | **Dés POLARIS - bubu** |
-| Thème | **POLARIS - bubu** |
+| Préréglages de dés (faces) | **Polaris-Dices-Bubu** |
+| Thème | **Polaris-Dices-Bubu** |
 
 4. Laissez **Texture**, **Matériau** et **Police** sur **Auto**. Cliquez sur **Jet de test**, puis sur **Sauvegarder**.
 5. Pour essayer les dés en privé, saisissez `/selfroll 1d20` dans le tchat. Pour voir la pièce au léviathan, essayez `/selfroll 4dc`.
@@ -24,9 +26,11 @@ Dix dés en acier marin patiné pour **Foundry Virtual Tabletop v14** et **Dice 
 
 ## MJ · Installer le module sur le serveur
 
+> Si la version 1.0.0 est déjà installée, suivez d’abord la procédure de réinstallation ci-dessous.
+
 L’installation se fait une seule fois sur le serveur. L’activation se fait dans chaque monde concerné.
 
-1. Installez [Dice So Nice](https://foundryvtt.com/packages/dice-so-nice/) **6.4.6**. Cette version précise est requise par Polaris-Dices-Bubu 1.0.0.
+1. Installez [Dice So Nice](https://foundryvtt.com/packages/dice-so-nice/) **6.4.6**. Cette version précise est requise par Polaris-Dices-Bubu 1.0.1.
 2. Sur l’écran de configuration du serveur Foundry v14, ouvrez **Modules additionnels → Installer un module**.
 3. Copiez l’adresse ci-dessous dans le champ **URL du manifeste**, puis cliquez sur **Installer**.
 
@@ -37,9 +41,9 @@ https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.j
 4. Ouvrez le monde et activez **Dice So Nice!** et **Polaris-Dices-Bubu** dans **Gestion des modules**. Enregistrez et rechargez la partie.
 5. Partagez cette page avec les joueurs. Pour utiliser ces dés en tant que MJ, suivez vous aussi les étapes de la section Joueurs.
 
-**Mises à jour** — utilisez la recherche de mises à jour des modules dans Foundry. Le lien du manifeste reste le même pour les prochaines versions stables.
+**Vous utilisez la 1.0.0 ?** La 1.0.1 change l’identifiant du module. Faites une sauvegarde et désactivez la 1.0.0 dans les mondes concernés. Depuis la configuration du serveur, désinstallez uniquement l’ancien module de dés Polaris. Conservez Dice So Nice. Réinstallez ensuite par le manifeste ci-dessus et réactivez le module dans chaque monde. Chaque joueur doit sélectionner à nouveau le préréglage et le thème. Pour les versions suivantes gardant le même identifiant, utilisez la recherche de mises à jour de Foundry.
 
-**Installation manuelle** — télécharger le fichier `polaris-dice-1.0.0.zip` joint à la [version 1.0.0](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.0.0). Arrêter Foundry, sauvegarder l’ancienne installation hors de Data/modules, puis extraire le contenu dans `Data/modules/polaris-dice/`. Vérifier le chemin `Data/modules/polaris-dice/module.json`. Les archives « Source code » générées par GitHub contiennent uniquement la page de présentation et ses illustrations.
+**Installation manuelle** — télécharger le fichier `Polaris-Dices-Bubu-1.0.1.zip` joint à la [version 1.0.1](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.0.1). Arrêter Foundry, sauvegarder l’ancienne installation hors de Data/modules, puis extraire le contenu dans `Data/modules/Polaris-Dices-Bubu/`. Vérifier le chemin `Data/modules/Polaris-Dices-Bubu/module.json`. Les archives « Source code » générées par GitHub contiennent uniquement la page de présentation, ses illustrations et le manifeste.
 
 ## Lire les dés
 
@@ -51,7 +55,7 @@ https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.j
 | Pièce DC | Baleine léviathan pour T (0), Ω pour H (1). |
 | Fate DF | −, face vierge, + pour −1, 0 et +1. |
 
-![Pièce DC — les deux textures à plat](piece.png)
+![Pièce DC — les deux textures à plat](Polaris-Dices-Bubu-piece.png)
 
 L’éclairage et les préférences individuelles influencent le rendu, notamment sur le D4. Si les couleurs diffèrent, vérifier les réglages par dé, les profils et les couleurs sauvegardées. Les plaques sont simulées par les textures et les cartes de relief.
 

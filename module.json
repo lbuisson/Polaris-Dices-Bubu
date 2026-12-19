@@ -1,0 +1,36 @@
+{
+  "id": "Polaris-Dices-Bubu",
+  "title": "Polaris-Dices-Bubu",
+  "description": "Dix dés en acier marin patiné pour Dice So Nice, avec inserts cyan, symbole Ω et pièce au léviathan.",
+  "version": "1.0.1",
+  "authors": [
+    {
+      "name": "Laurent Buisson (bubu)"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371",
+    "maximum": "14"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "compatibility": {
+          "minimum": "6.4.6",
+          "maximum": "6.4.6"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "Polaris-Dices-Bubu.mjs"
+  ],
+  "url": "https://github.com/lbuisson/Polaris-Dices-Bubu",
+  "manifest": "https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.json",
+  "download": "https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.0.1/Polaris-Dices-Bubu-1.0.1.zip",
+  "bugs": "https://github.com/lbuisson/Polaris-Dices-Bubu/issues",
+  "changelog": "https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.0.1"
+}
