@@ -1,1 +1,60 @@
 # Polaris-Dices-Bubu
+
+Dix dés en acier marin patiné pour **Foundry Virtual Tabletop v14** et **Dice So Nice 6.4.6**. Cette édition a été testée sur Foundry 14.371. Elle conserve les formes natives et les résultats du tchat.
+
+![Dés classiques — aperçu à plat des textures](des.png)
+
+## Joueurs · Choisir vos dés
+
+**Vous n’avez rien à télécharger.** Une fois les deux modules activés par le MJ, rejoignez la partie. Chaque joueur peut choisir son apparence sans modifier celle des autres.
+
+1. Ouvrez les paramètres de Foundry avec la roue dentée, puis **Configurer les options → Modules → Dice So Nice!**.
+2. Cliquez sur **Modifier mes dés**, puis ouvrez **Apparence**. Sélectionnez **Global** sous l’aperçu pour appliquer le thème à tous les dés.
+3. Choisissez les deux entrées suivantes.
+
+| Réglage | Valeur |
+| --- | --- |
+| Préréglages de dés (faces) | **Dés POLARIS - bubu** |
+| Thème | **POLARIS - bubu** |
+
+4. Laissez **Texture**, **Matériau** et **Police** sur **Auto**. Cliquez sur **Jet de test**, puis sur **Sauvegarder**.
+5. Pour essayer les dés en privé, saisissez `/selfroll 1d20` dans le tchat. Pour voir la pièce au léviathan, essayez `/selfroll 4dc`.
+
+**Le thème est absent ?** Demandez au MJ de vérifier que les deux modules sont actifs, puis rechargez la partie. Si les jets apparaissent uniquement dans le tchat, vérifiez **Activer les dés 3D** dans Dice So Nice.
+
+## MJ · Installer le module sur le serveur
+
+L’installation se fait une seule fois sur le serveur. L’activation se fait dans chaque monde concerné.
+
+1. Installez [Dice So Nice](https://foundryvtt.com/packages/dice-so-nice/) **6.4.6**. Cette version précise est requise par Polaris-Dices-Bubu 1.0.0.
+2. Sur l’écran de configuration du serveur Foundry v14, ouvrez **Modules additionnels → Installer un module**.
+3. Copiez l’adresse ci-dessous dans le champ **URL du manifeste**, puis cliquez sur **Installer**.
+
+```text
+https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.json
+```
+
+4. Ouvrez le monde et activez **Dice So Nice!** et **Polaris-Dices-Bubu** dans **Gestion des modules**. Enregistrez et rechargez la partie.
+5. Partagez cette page avec les joueurs. Pour utiliser ces dés en tant que MJ, suivez vous aussi les étapes de la section Joueurs.
+
+**Mises à jour** — utilisez la recherche de mises à jour des modules dans Foundry. Le lien du manifeste reste le même pour les prochaines versions stables.
+
+**Installation manuelle** — télécharger le fichier `polaris-dice-1.0.0.zip` joint à la [version 1.0.0](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.0.0). Arrêter Foundry, sauvegarder l’ancienne installation hors de Data/modules, puis extraire le contenu dans `Data/modules/polaris-dice/`. Vérifier le chemin `Data/modules/polaris-dice/module.json`. Les archives « Source code » générées par GitHub contiennent uniquement la page de présentation et ses illustrations.
+
+## Lire les dés
+
+| Type | Marquage |
+| --- | --- |
+| D2, D4, D6, D8, D12 et D20 | Ω pour le maximum. Lire le D4 au sommet. |
+| D10 | Ω remplace 0 et vaut 10 sur le dé seul. |
+| D100 | Ω remplace 00. Pour un percentile, Ω vaut zéro dans sa colonne. Deux Ω donnent 100. |
+| Pièce DC | Baleine léviathan pour T (0), Ω pour H (1). |
+| Fate DF | −, face vierge, + pour −1, 0 et +1. |
+
+![Pièce DC — les deux textures à plat](piece.png)
+
+L’éclairage et les préférences individuelles influencent le rendu, notamment sur le D4. Si les couleurs diffèrent, vérifier les réglages par dé, les profils et les couleurs sauvegardées. Les plaques sont simulées par les textures et les cartes de relief.
+
+[Signaler un problème](https://github.com/lbuisson/Polaris-Dices-Bubu/issues) en précisant les versions de Foundry et de Dice So Nice, ainsi que la formule du jet.
+
+Création communautaire indépendante de Laurent Buisson (bubu). Diffusion directe via GitHub. La texture de base et le motif de baleine ont été générés avec l’aide de l’IA, également utilisée pour le développement et la documentation. Ce module n’est affilié ni à l’éditeur de Polaris ni aux auteurs de Foundry VTT ou de [Dice So Nice](https://foundryvtt.com/packages/dice-so-nice/).
