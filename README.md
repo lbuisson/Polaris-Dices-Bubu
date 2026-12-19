@@ -6,24 +6,6 @@ Dix dés en acier marin patiné pour **Foundry Virtual Tabletop v14** et **Dice 
 
 ![Dés classiques — aperçu à plat des textures](Polaris-Dices-Bubu-des.png)
 
-## Joueurs · Choisir vos dés
-
-**Vous n’avez rien à télécharger.** Une fois les deux modules activés par le MJ, rejoignez la partie. Chaque joueur peut choisir son apparence sans modifier celle des autres.
-
-1. Ouvrez les paramètres de Foundry avec la roue dentée, puis **Configurer les options → Modules → Dice So Nice!**.
-2. Cliquez sur **Modifier mes dés**, puis ouvrez **Apparence**. Sélectionnez **Global** sous l’aperçu pour appliquer le thème à tous les dés.
-3. Choisissez les deux entrées suivantes.
-
-| Réglage | Valeur |
-| --- | --- |
-| Préréglages de dés (faces) | **Polaris-Dices-Bubu** |
-| Thème | **Polaris-Dices-Bubu** |
-
-4. Laissez **Texture**, **Matériau** et **Police** sur **Auto**. Cliquez sur **Jet de test**, puis sur **Sauvegarder**.
-5. Pour essayer les dés en privé, saisissez `/selfroll 1d20` dans le tchat. Pour voir la pièce au léviathan, essayez `/selfroll 4dc`.
-
-**Le thème est absent ?** Demandez au MJ de vérifier que les deux modules sont actifs, puis rechargez la partie. Si les jets apparaissent uniquement dans le tchat, vérifiez **Activer les dés 3D** dans Dice So Nice.
-
 ## MJ · Installer le module sur le serveur
 
 > Si la version 1.0.0 est déjà installée, suivez d’abord la procédure de réinstallation ci-dessous.
@@ -44,6 +26,26 @@ https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.j
 **Vous utilisez la 1.0.0 ?** La 1.0.1 change l’identifiant du module. Faites une sauvegarde et désactivez la 1.0.0 dans les mondes concernés. Depuis la configuration du serveur, désinstallez uniquement l’ancien module de dés Polaris. Conservez Dice So Nice. Réinstallez ensuite par le manifeste ci-dessus et réactivez le module dans chaque monde. Chaque joueur doit sélectionner à nouveau le préréglage et le thème. Pour les versions suivantes gardant le même identifiant, utilisez la recherche de mises à jour de Foundry.
 
 **Installation manuelle** — télécharger le fichier `Polaris-Dices-Bubu-1.0.1.zip` joint à la [version 1.0.1](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.0.1). Arrêter Foundry, sauvegarder l’ancienne installation hors de Data/modules, puis extraire le contenu dans `Data/modules/Polaris-Dices-Bubu/`. Vérifier le chemin `Data/modules/Polaris-Dices-Bubu/module.json`. Les archives « Source code » générées par GitHub contiennent uniquement la page de présentation, ses illustrations et le manifeste.
+
+## Joueurs · Choisir vos dés
+
+**Vous n’avez rien à télécharger.** Une fois les deux modules activés par le MJ, rejoignez la partie. Chaque joueur peut choisir son apparence sans modifier celle des autres.
+
+1. Ouvrez les paramètres de Foundry avec la roue dentée, puis **Configurer les options → Modules → Dice So Nice!**.
+2. Cliquez sur **Modifier mes dés**, puis ouvrez **Apparence**. Sélectionnez **Global** sous l’aperçu pour appliquer le thème à tous les dés.
+3. Choisissez les deux entrées suivantes.
+
+| Réglage | Valeur |
+| --- | --- |
+| Préréglages de dés (faces) | **Polaris-Dices-Bubu** |
+| Thème | **Polaris-Dices-Bubu** |
+
+4. Laissez **Texture**, **Matériau** et **Police** sur **Auto**. Cliquez sur **Jet de test**, puis sur **Sauvegarder**.
+5. Pour essayer les dés en privé, saisissez `/selfroll 1d20` dans le tchat. Pour voir la pièce au léviathan, essayez `/selfroll 4dc`.
+
+**Le thème est absent ?** Demandez au MJ de vérifier que les deux modules sont actifs, puis rechargez la partie. Si les jets apparaissent uniquement dans le tchat, vérifiez **Activer les dés 3D** dans Dice So Nice.
+
+![Dés aperçu dans Foundry VTT](Polaris-Dices-Bubu-FoundryVTT.png)
 
 ## Lire les dés
 
