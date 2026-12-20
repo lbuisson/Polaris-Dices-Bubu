@@ -1,6 +1,6 @@
 # Polaris-Dices-Bubu
 
-**Version 1.0.1** · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson)
+**Version 1.0.1**
 
 Dix dés en acier marin patiné pour **Foundry Virtual Tabletop v14** et **Dice So Nice 6.4.6**. La version 1.0.1 reprend les dix dés testés en jeu sur Foundry 14.371 avec la version 1.0.0. Elle conserve les formes natives et les résultats du tchat.
 
@@ -63,4 +63,17 @@ L’éclairage et les préférences individuelles influencent le rendu, notammen
 
 [Signaler un problème](https://github.com/lbuisson/Polaris-Dices-Bubu/issues) en précisant les versions de Foundry et de Dice So Nice, ainsi que la formule du jet.
 
-Création communautaire indépendante de Laurent Buisson (bubu). Diffusion directe via GitHub. La texture de base et le motif de baleine ont été générés avec l’aide de l’IA, également utilisée pour le développement et la documentation. Ce module n’est affilié ni à l’éditeur de Polaris ni aux auteurs de Foundry VTT ou de [Dice So Nice](https://foundryvtt.com/packages/dice-so-nice/).
+## Crédits
+
+### Univers de Polaris
+
+**Polaris**, un jeu de rôle de Philippe TESSIER.<br>
+© 2016 Black Book Editions - Tous droits réservés.
+
+### Dés et module Foundry VTT
+
+Création communautaire indépendante de Laurent Buisson (bubu). Visuels, développement et documentation réalisés avec l’aide de l’IA. Projet sans affiliation officielle avec les éditeurs de Polaris et de Foundry VTT ni avec les auteurs de [Dice So Nice](https://foundryvtt.com/packages/dice-so-nice/).
+
+Ces dés vous plaisent ? Vous pouvez soutenir le travail de Laurent sur Polaris.
+
+[♡ Soutenir sur GitHub Sponsors](https://github.com/sponsors/lbuisson)
