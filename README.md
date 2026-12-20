@@ -1,6 +1,6 @@
 # Polaris-Dices-Bubu
 
-**Version 1.0.1**
+**Version 1.0.1** · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson)
 
 Dix dés en acier marin patiné pour **Foundry Virtual Tabletop v14** et **Dice So Nice 6.4.6**. La version 1.0.1 reprend les dix dés testés en jeu sur Foundry 14.371 avec la version 1.0.0. Elle conserve les formes natives et les résultats du tchat.
 
