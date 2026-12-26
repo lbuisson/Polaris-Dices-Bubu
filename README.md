@@ -2,57 +2,116 @@
 
 **Version 1.1.0** · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
-Dix dés en acier marin patiné pour **Foundry Virtual Tabletop v14** et **Dice So Nice 6.4.6**. Chaque joueur choisit parmi huit finitions. **Abysses** conserve le bleu d’origine. Les autres finitions changent la teinte de l’acier et gardent les mêmes gravures, les mêmes coraux et les mêmes inserts cyan. Le D4 se lit au sommet, avec des chiffres et un Ω agrandis et mieux détachés du fond.
+Dix dés en acier marin patiné pour **Foundry VTT v14** et **Dice So Nice! 6.4.6**. Chaque joueur choisit sa finition. **Abysses** conserve le bleu d’origine. Seule la teinte du métal change. Les gravures, les coraux, les inserts cyan et les résultats des jets restent identiques. Les inscriptions du D4 sont agrandies pour faciliter la lecture au sommet.
 
-![Les huit finitions, simulation à partir des textures du module](Polaris-Dices-Bubu-finitions.jpg)
+| Vous êtes… | Première utilisation | Mise à jour |
+| --- | --- | --- |
+| MJ ou administrateur du serveur | [Installer et activer les modules](#installation-mj) | [Mettre à jour le serveur](#mise-à-jour-mj) |
+| Joueur ou joueuse (PJ) | [Choisir votre finition](#configuration-pj) | [Retrouver vos dés après la mise à jour](#mise-à-jour-pj) |
 
-*Simulation des finitions. Dans Foundry, l’éclairage et les réglages graphiques influencent le rendu.*
+[**Voir les huit planches en détail**](#les-huit-finitions) · [Lire les dés](#lire-les-dés) · [Dépannage](#dépannage)
 
-## MJ · Installer le module sur le serveur
+![Nuancier des huit finitions des dés Polaris](Polaris-Dices-Bubu-finitions.jpg)
 
-> **Depuis la 1.0.1**, utilisez la recherche de mises à jour de Foundry. Le préréglage existant conserve le bleu Abysses. Depuis la 1.0.0, suivez la procédure de réinstallation ci-dessous.
+## Installation MJ
 
-L’installation se fait une seule fois sur le serveur. L’activation se fait dans chaque monde concerné.
+L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ les active ensuite **dans chaque monde**. Pour vos jets de MJ, suivez la [configuration PJ](#configuration-pj) avec votre compte.
 
-1. Installez [Dice So Nice](https://foundryvtt.com/packages/dice-so-nice/) **6.4.6**. Cette version précise est requise par Polaris-Dices-Bubu 1.1.0.
-2. Sur l’écran de configuration du serveur Foundry v14, ouvrez **Modules additionnels → Installer un module**.
-3. Copiez l’adresse ci-dessous dans le champ **URL du manifeste**, puis cliquez sur **Installer**.
+### 1. Installer les modules sur le serveur
 
-```text
-https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.json
-```
+1. Depuis l’écran d’accueil de Foundry, hors partie, ouvrez **Modules** (*Add-on Modules* en anglais). Si le monde est ouvert, prévenez les joueurs avant de choisir **Paramètres → Retour à l’accueil**.
+2. Vérifiez la version de **Dice So Nice!**. Polaris-Dices-Bubu 1.1.0 exige **6.4.6**. S’il est déjà installé en 6.4.6, passez à l’étape 3. S’il manque, cliquez sur **Installer un module**, collez le lien suivant dans **URL du manifeste** et cliquez sur **Installer**. Si une autre version est déjà présente, vérifiez les besoins de vos autres mondes avant de la remplacer.
 
-4. Ouvrez le monde et activez **Dice So Nice!** et **Polaris-Dices-Bubu** dans **Gestion des modules**. Enregistrez et rechargez la partie.
-5. Partagez cette page avec les joueurs. Pour utiliser ces dés en tant que MJ, suivez vous aussi les étapes de la section Joueurs.
+   ```text
+   https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/6.4.6/module/module.json
+   ```
 
-**Vous utilisez la 1.0.0 ?** La 1.0.1 a changé l’identifiant du module. Faites une sauvegarde et désactivez la 1.0.0 dans les mondes concernés. Depuis la configuration du serveur, désinstallez uniquement l’ancien module de dés Polaris. Conservez Dice So Nice. Réinstallez ensuite par le manifeste ci-dessus et réactivez le module dans chaque monde. Chaque joueur doit sélectionner à nouveau le préréglage et le thème. Pour les versions suivantes gardant le même identifiant, utilisez la recherche de mises à jour de Foundry.
+3. Revenez dans **Modules → Installer un module**. Pour **Polaris-Dices-Bubu**, collez l’adresse permanente ci-dessous dans **URL du manifeste**, en bas de la fenêtre.
 
-**Installation manuelle** — télécharger le fichier `Polaris-Dices-Bubu-1.1.0.zip` joint à la [version 1.1.0](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.1.0). Arrêter Foundry, sauvegarder l’ancienne installation hors de Data/modules, puis extraire le contenu dans `Data/modules/Polaris-Dices-Bubu/`. Vérifier le chemin `Data/modules/Polaris-Dices-Bubu/module.json`. Les archives « Source code » générées par GitHub contiennent uniquement la page de présentation, ses illustrations et le manifeste.
+   ```text
+   https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.json
+   ```
 
-## Joueurs · Choisir vos dés
+4. Cliquez sur **Installer**. Attendez la confirmation et vérifiez que **Polaris-Dices-Bubu 1.1.0** figure dans la liste. Conservez cette adresse pour les prochaines versions.
 
-**Vous n’avez rien à télécharger.** Une fois les deux modules activés par le MJ, rejoignez la partie. Chaque joueur peut choisir son apparence sans modifier celle des autres.
+### 2. Activer les dés dans le monde
 
-1. Ouvrez les paramètres de Foundry avec la roue dentée, puis **Configurer les options → Modules → Dice So Nice!**.
-2. Cliquez sur **Modifier mes dés**, puis ouvrez **Apparence**. Sélectionnez **Global** sous l’aperçu pour appliquer le thème à tous les dés.
-3. Sous **Préréglages de dés (faces)**, ouvrez le groupe **Polaris-Dices-Bubu** et sélectionnez votre finition. Gardez le même thème pour les huit couleurs.
+1. Lancez votre monde et connectez-vous en tant que MJ.
+2. Dans la barre latérale, cliquez sur la roue dentée **Paramètres → Gestion des modules**.
+3. Cochez **Dice So Nice!** et **Polaris-Dices-Bubu**. Enregistrez, puis acceptez le rechargement du monde.
+4. Vérifiez que les huit finitions apparaissent dans **Modifier mes dés**. Transmettez le [guide des joueurs](https://github.com/lbuisson/Polaris-Dices-Bubu#configuration-pj) à votre groupe.
 
-| Réglage | Valeur |
+## Mise à jour MJ
+
+**Depuis la 1.0.1 ou une version ultérieure**, utilisez le bouton de mise à jour du module. Le passage de la 1.0.1 à la 1.1.0 conserve le bleu Abysses. Inutile de ressaisir le manifeste ou de désinstaller le module.
+
+1. Hors séance, sauvegardez le monde et revenez à l’accueil de Foundry.
+2. Ouvrez **Modules**, recherchez **Polaris-Dices-Bubu** et cliquez sur **Vérifier les mises à jour** ou **Mettre à jour** sur sa ligne. Évitez **Tout mettre à jour** pour conserver Dice So Nice! en 6.4.6.
+3. Attendez la fin du téléchargement. Contrôlez le numéro de version affiché. Si Foundry indique **À jour**, aucune autre installation n’est nécessaire.
+4. Relancez le monde, vérifiez que les deux modules sont actifs, puis demandez aux joueurs de recharger la partie. Faites un jet privé avec `/selfroll 1d4 + 1d20`.
+
+**Vous utilisez encore la 1.0.0 ?** L’identifiant du module a changé. Sauvegardez vos données, désactivez l’ancien module de dés `polaris-dice` dans les mondes concernés, puis revenez à l’accueil. Dans **Modules**, faites un clic droit sur l’ancienne édition et choisissez **Désinstaller**. Gardez Dice So Nice! installé. Reprenez ensuite [l’installation MJ](#installation-mj). Chaque joueur devra sélectionner à nouveau le préréglage et le thème.
+
+<details>
+<summary>Installation ou mise à jour manuelle avec le ZIP</summary>
+
+1. Téléchargez [Polaris-Dices-Bubu-1.1.0.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.1.0/Polaris-Dices-Bubu-1.1.0.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.1.0). Les archives **Source code** de GitHub ne contiennent pas le module installable.
+2. Arrêtez Foundry. En cas de mise à jour, déplacez l’ancien dossier du module hors de `Data/modules` pour le sauvegarder.
+3. Extrayez le ZIP dans `Data/modules/Polaris-Dices-Bubu/`. Le fichier `Data/modules/Polaris-Dices-Bubu/module.json` doit se trouver directement dans ce dossier.
+4. Redémarrez Foundry et vérifiez l’activation des deux modules dans chaque monde.
+
+</details>
+
+## Configuration PJ
+
+**Vous n’avez rien à installer sur votre ordinateur.** Une fois les deux modules activés par le MJ, rejoignez le monde avec votre compte.
+
+1. Cliquez sur la roue dentée **Paramètres → Paramètres de la partie → Dice So Nice!**.
+2. Ouvrez **Modifier mes dés → Apparence** et sélectionnez **Global** sous l’aperçu pour appliquer la même finition à tous vos dés.
+3. Dans **Préréglages de dés (faces)**, choisissez votre finition dans le groupe **Polaris-Dices-Bubu**. Par exemple, sélectionnez **Polaris-Dices-Bubu · Émeraude** pour le vert marin.
+4. Dans **Thème**, choisissez **Polaris-Dices-Bubu** pour les huit finitions. Laissez **Texture** sur **Aucun / Auto (Thème)**, **Matériau** sur **Auto (Thème / Texture)** et **Police** sur **Auto (Thème)**.
+5. Cliquez sur **Jet de test**, puis sur **Sauvegarder**. Essayez `/selfroll 1d4 + 1d20` dans le tchat. Vous seul voyez ce jet. Pour essayer la pièce au léviathan, utilisez `/selfroll 4dc`.
+
+## Mise à jour PJ
+
+Le MJ met à jour le module sur le serveur. Une fois la partie relancée, rechargez la page ou reconnectez-vous au monde.
+
+- **Vous utilisiez déjà la 1.0.1** — votre ancien préréglage correspond à **Polaris-Dices-Bubu · Abysses**. Pour garder le bleu, faites simplement un jet de contrôle.
+- **Vous venez de la 1.0.0** — refaites la [configuration PJ](#configuration-pj) et sauvegardez votre choix.
+- **Vous voulez changer de couleur** — modifiez uniquement **Préréglages de dés (faces)**, gardez le thème commun et sauvegardez. Votre choix reste personnel.
+
+## Les huit finitions
+
+Cliquez sur une planche pour l’agrandir. Chacune montre les dix dés, la comparaison du D4 en lumière faible et les deux faces de la pièce DC.
+
+*Ces simulations utilisent les géométries natives de Dice So Nice. La mention « Textures 1.0.1 » en pied de planche désigne la base graphique d’origine. Les huit finitions et le D4 ajusté sont intégrés à la version 1.1.0. Le rendu en partie dépend de l’éclairage.*
+
+| **01 · Abysses** — Acier bleu nuit (par défaut) | **02 · Réacteur** — Rouge industriel |
+| :---: | :---: |
+| [![Abysses, acier bleu nuit — dix dés, détail du D4 et pièce DC](docs/planches/Polaris-Dices-Bubu-01-abysses.webp)](docs/planches/Polaris-Dices-Bubu-01-abysses.webp) | [![Réacteur, rouge industriel — dix dés, détail du D4 et pièce DC](docs/planches/Polaris-Dices-Bubu-02-reacteur.webp)](docs/planches/Polaris-Dices-Bubu-02-reacteur.webp) |
+
+| **03 · Émeraude** — Vert marin | **04 · Cuivre** — Cuivre oxydé |
+| :---: | :---: |
+| [![Émeraude, vert marin — dix dés, détail du D4 et pièce DC](docs/planches/Polaris-Dices-Bubu-03-emeraude.webp)](docs/planches/Polaris-Dices-Bubu-03-emeraude.webp) | [![Cuivre, cuivre oxydé — dix dés, détail du D4 et pièce DC](docs/planches/Polaris-Dices-Bubu-04-cuivre.webp)](docs/planches/Polaris-Dices-Bubu-04-cuivre.webp) |
+
+| **05 · Anomalie** — Violet abyssal | **06 · Orichalque** — Laiton ancien |
+| :---: | :---: |
+| [![Anomalie, violet abyssal — dix dés, détail du D4 et pièce DC](docs/planches/Polaris-Dices-Bubu-05-anomalie.webp)](docs/planches/Polaris-Dices-Bubu-05-anomalie.webp) | [![Orichalque, laiton ancien — dix dés, détail du D4 et pièce DC](docs/planches/Polaris-Dices-Bubu-06-orichalque.webp)](docs/planches/Polaris-Dices-Bubu-06-orichalque.webp) |
+
+| **07 · Titane** — Argent satiné | **08 · Obsidienne** — Anthracite |
+| :---: | :---: |
+| [![Titane, argent satiné — dix dés, détail du D4 et pièce DC](docs/planches/Polaris-Dices-Bubu-07-titane.webp)](docs/planches/Polaris-Dices-Bubu-07-titane.webp) | [![Obsidienne, anthracite — dix dés, détail du D4 et pièce DC](docs/planches/Polaris-Dices-Bubu-08-obsidienne.webp)](docs/planches/Polaris-Dices-Bubu-08-obsidienne.webp) |
+
+[Retour au choix de la finition](#configuration-pj)
+
+## Dépannage
+
+| Problème | Vérification |
 | --- | --- |
-| Préréglages de dés (faces) | **Polaris-Dices-Bubu · Abysses** pour le bleu, ou l’une des sept autres finitions |
-| Thème | **Polaris-Dices-Bubu** |
-
-4. Laissez **Texture**, **Matériau** et **Police** sur **Auto**. Cliquez sur **Jet de test**, puis sur **Sauvegarder**.
-5. Pour essayer les dés en privé, saisissez `/selfroll 1d20` dans le tchat. Pour voir la pièce au léviathan, essayez `/selfroll 4dc`.
-
-| Finition | Couleur | Finition | Couleur |
-| --- | --- | --- | --- |
-| Abysses | Bleu nuit | Anomalie | Violet abyssal |
-| Réacteur | Rouge industriel | Orichalque | Laiton ancien |
-| Émeraude | Vert marin | Titane | Argent satiné |
-| Cuivre | Cuivre oxydé | Obsidienne | Anthracite |
-
-**Le thème est absent ?** Demandez au MJ de vérifier que les deux modules sont actifs, puis rechargez la partie. Si les jets apparaissent uniquement dans le tchat, vérifiez **Activer les dés 3D** dans Dice So Nice.
+| Bouton de mise à jour absent | À l’accueil, le MJ peut faire un clic droit sur le module et choisir **Déverrouiller** s’il est verrouillé. |
+| Le thème ou les huit finitions manquent | Le MJ vérifie les versions, puis l’activation des deux modules dans le monde. Rechargez la partie. |
+| Le résultat apparaît uniquement dans le tchat | Dans **Modifier mes dés → Préférences → Visibilité des dés**, choisissez **Afficher tous les dés** ou **Afficher seulement les miens**, puis sauvegardez. |
+| Un seul dé conserve une autre couleur | Vérifiez les réglages propres à ce dé, le profil chargé et les couleurs sauvegardées dans Dice So Nice. |
 
 ## Lire les dés
 
