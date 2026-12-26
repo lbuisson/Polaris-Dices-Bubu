@@ -54,8 +54,6 @@ https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.j
 
 **Le thème est absent ?** Demandez au MJ de vérifier que les deux modules sont actifs, puis rechargez la partie. Si les jets apparaissent uniquement dans le tchat, vérifiez **Activer les dés 3D** dans Dice So Nice.
 
-![Aperçu de la version précédente dans Foundry VTT](Polaris-Dices-Bubu-FoundryVTT.png)
-
 ## Lire les dés
 
 | Type | Marquage |
