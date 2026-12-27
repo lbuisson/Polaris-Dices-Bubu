@@ -47,6 +47,10 @@ def validate(m):
     # Le manifeste déjà distribué en 1.1.0 n'a pas de champ readme.
     if "readme" in m or v != "1.1.0":
         check(m.get("readme") == URL + "#readme", "Adresse readme incorrecte")
+    if number(v) >= (1, 2, 2):
+        check(m.get("esmodules") == [NAME + ".mjs", NAME + "-journal.mjs"],
+              "Enregistrement des dés ou du journal absent")
+        check(m.get("styles") == [NAME + "-journal.css"], "Style du journal absent")
     c = m["compatibility"]
     check(c["minimum"] == c["maximum"] == "14" and re.fullmatch(r"14\.\d+", c["verified"]),
           "Revoir la compatibilité Foundry")

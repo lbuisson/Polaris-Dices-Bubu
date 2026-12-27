@@ -62,6 +62,11 @@ class Journal(unittest.TestCase):
             with self.subTest(compat=compat), self.assertRaises(ValueError):
                 j.notes(self.md, m)
 
+    def test_embedded_journal(self):
+        for key in ("esmodules", "styles"):
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                j.notes(self.md, {**self.m, key: self.m[key][:-1]})
+
     def test_bad_metadata(self):
         for key in ["id", "title", "version", "url", "download", "changelog", "manifest", "readme", "bugs"]:
             with self.subTest(key=key), self.assertRaises(ValueError):

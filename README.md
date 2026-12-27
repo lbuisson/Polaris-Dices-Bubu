@@ -6,11 +6,11 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-**Version 1.2.1** · [Journal des modifications](#journal-des-modifications) · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.2.1) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+**Version 1.2.2** · [Journal des modifications](#journal-des-modifications) · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.2.2) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
 Dix dés en acier marin patiné pour **Foundry VTT v14** et **Dice So Nice! 6.4.6 ou version ultérieure**.
 
-**Nouveautés de la 1.2.1** — Vous pouvez activer les dés avec **Dice So Nice! 7.0.1**. Les dix dés et les huit finitions conservent leur apparence. Aucune migration n’est nécessaire.
+**Nouveautés de la 1.2.2** — Chaque MJ découvre les changements à l’ouverture du monde et peut [relire le journal dans Foundry](#journal-du-mj). Les joueurs conservent leurs dés sans fenêtre supplémentaire.
 
 | Vous êtes… | Première utilisation | Mise à jour |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ
    https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.json
    ```
 
-4. Cliquez sur **Installer**. Attendez la confirmation et vérifiez que **Polaris-Dices-Bubu 1.2.1** figure dans la liste. Conservez cette adresse pour les prochaines versions.
+4. Cliquez sur **Installer**. Attendez la confirmation et vérifiez que **Polaris-Dices-Bubu 1.2.2** figure dans la liste. Conservez cette adresse pour les prochaines versions.
 
 ### 2. Activer les dés dans le monde
 
@@ -51,24 +51,30 @@ L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ
 
 ## Mise à jour MJ
 
-**Depuis la 1.0.1 ou une version ultérieure**, utilisez le bouton de mise à jour du module. Le passage de la 1.0.1 à la 1.2.1 conserve le bleu Abysses. Inutile de ressaisir le manifeste ou de désinstaller le module.
+**Depuis la 1.0.1 ou une version ultérieure**, utilisez le bouton de mise à jour du module. Le passage de la 1.0.1 à la 1.2.2 conserve le bleu Abysses. Inutile de ressaisir le manifeste ou de désinstaller le module.
 
 1. Consultez les [notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest) et les consignes de migration. Hors séance, sauvegardez le monde et revenez à l’accueil de Foundry.
 2. Ouvrez **Modules**, recherchez **Polaris-Dices-Bubu** et cliquez sur **Vérifier les mises à jour** ou **Mettre à jour**. Vous pouvez conserver Dice So Nice! 6.4.6 ou 7.0.0. Pour passer à la 7.0.1, mettez d’abord les dés à jour. Si la 7.0.1 est déjà présente, mettez à jour les dés puis vérifiez leur activation.
 3. Attendez la fin du téléchargement. Contrôlez le numéro de version affiché. Si Foundry indique **À jour**, aucune autre installation n’est nécessaire.
-4. Relancez le monde, vérifiez que les deux modules sont actifs, puis demandez aux joueurs de recharger la partie. Les [notes de la 1.2.1](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.2.1) restent accessibles même si aucune fenêtre ne s’ouvre au lancement. Faites un jet privé avec `/selfroll 1d4 + 1d20`.
+4. Relancez le monde, vérifiez que les deux modules sont actifs, puis demandez aux joueurs de recharger la partie. Le [journal du MJ](#journal-du-mj) s’ouvre après le chargement du monde. Faites un jet privé avec `/selfroll 1d4 + 1d20`.
 
 **Vous utilisez encore la 1.0.0 ?** L’identifiant du module a changé. Sauvegardez vos données, désactivez l’ancien module de dés `polaris-dice` dans les mondes concernés, puis revenez à l’accueil. Dans **Modules**, faites un clic droit sur l’ancienne édition et choisissez **Désinstaller**. Gardez Dice So Nice! installé. Reprenez ensuite [l’installation MJ](#installation-mj). Chaque joueur devra sélectionner à nouveau le préréglage et le thème.
 
 <details>
 <summary>Installation ou mise à jour manuelle avec le ZIP</summary>
 
-1. Téléchargez [Polaris-Dices-Bubu-1.2.1.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.2.1/Polaris-Dices-Bubu-1.2.1.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.2.1). Les archives **Source code** de GitHub ne contiennent pas le module installable.
+1. Téléchargez [Polaris-Dices-Bubu-1.2.2.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.2.2/Polaris-Dices-Bubu-1.2.2.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.2.2). Les archives **Source code** de GitHub ne contiennent pas le module installable.
 2. Arrêtez Foundry. En cas de mise à jour, déplacez l’ancien dossier du module hors de `Data/modules` pour le sauvegarder.
 3. Extrayez le ZIP dans `Data/modules/Polaris-Dices-Bubu/`. Le fichier `Data/modules/Polaris-Dices-Bubu/module.json` doit se trouver directement dans ce dossier.
 4. Redémarrez Foundry et vérifiez l’activation des deux modules dans chaque monde.
 
 </details>
+
+## Journal du MJ
+
+Chaque MJ voit le journal une fois par version dans chaque monde. Fermez d’abord le journal de Calendaria s’il est ouvert. Au premier lancement de cette version, la 1.2.2 et la 1.2.1 sont dépliées. Par la suite, les nouveautés depuis votre dernière consultation sont dépliées automatiquement.
+
+Pour relire une version, ouvrez **Paramètres de la partie → Polaris-Dices-Bubu → Journal des modifications**, puis cliquez sur son numéro. L’historique est inclus dans le module. Seul le lien vers la [publication GitHub](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.2.2) demande un accès à Internet.
 
 ## Configuration PJ
 
@@ -93,7 +99,7 @@ Le MJ met à jour le module sur le serveur. Une fois la partie relancée, rechar
 
 Cliquez sur une planche pour l’agrandir. Chacune montre les dix dés, la comparaison du D4 en lumière faible et les deux faces de la pièce DC.
 
-*Les planches de référence montrent les finitions de la 1.1.0 sur les formes natives de Dice So Nice. La mention « Textures 1.0.1 » désigne la base graphique. La 1.2.1 conserve ces fonds et les inscriptions renforcées de la 1.2.0. Le rendu dépend de l’éclairage.*
+*Les planches de référence montrent les finitions de la 1.1.0 sur les formes natives de Dice So Nice. La mention « Textures 1.0.1 » désigne la base graphique. La 1.2.2 conserve ces fonds et les inscriptions renforcées de la 1.2.0. Le rendu dépend de l’éclairage.*
 
 | **01 · Abysses** — Acier bleu nuit (par défaut) | **02 · Réacteur** — Rouge industriel |
 | :---: | :---: |
@@ -143,6 +149,29 @@ L’éclairage et les préférences individuelles influencent le rendu, notammen
 ## Journal des modifications
 
 Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
+
+### 1.2.2 — 27 décembre 2026
+
+**🆕 Nouveautés**
+
+- Le journal des dés s’ouvre au lancement du monde une fois par version pour chaque MJ. Les six versions sont consultables sans connexion à GitHub.
+
+**🎲 Pour le MJ**
+
+- La première ouverture présente aussi la 1.2.1. Ensuite, les versions manquées sont dépliées. Si le journal de Calendaria est ouvert au démarrage, fermez-le pour lire celui des dés.
+- Pour relire les notes, ouvrez **Paramètres de la partie → Polaris-Dices-Bubu → Journal des modifications**.
+
+**👤 Pour les joueurs**
+
+- Aucune fenêtre ne s’ouvre pour les joueurs. Les dix dés, les huit finitions et vos réglages sont conservés.
+
+**🔄 Migration et mise à jour**
+
+- Aucune migration des données du monde n’est nécessaire. Depuis la 1.0.1, utilisez **Mettre à jour** dans Foundry. Depuis la 1.0.0, suivez le [guide de réinstallation](https://github.com/lbuisson/Polaris-Dices-Bubu#mise-à-jour-mj).
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14 et Dice So Nice! 6.4.6 minimum. Contrôles sur Foundry 14.371 avec les versions 6.4.6, 7.0.0 et 7.0.1 de Dice So Nice! Calendaria reste facultatif.
 
 ### 1.2.1 — 27 décembre 2026
 

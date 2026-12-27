@@ -66,3 +66,9 @@ Remplacer la date par le jour, le mois français en minuscules et l’année. Su
 
 - Limite et solution éventuelle.
 ```
+
+## Journal intégré depuis la 1.2.2
+
+Appliquer la procédure foundry-changelog à chaque livraison. Générer l’historique embarqué depuis le README public avant de construire le ZIP. Comparer les versions, les dates, les notes et les manifestes. Préserver la préférence de lecture de chaque MJ et le lien GitHub propre à la version. Vérifier les notes synchronisées après publication.
+
+Tester la mise à jour par manifeste en monde isolé, la première ouverture pour deux MJ, la relecture depuis les paramètres, une reconnexion, le saut de versions et la cohabitation avec Calendaria. Contrôler que la lecture fonctionne sans GitHub et que le joueur ne reçoit aucune fenêtre. Distinguer les essais simulés des observations en jeu. Laisser Laurent effectuer lui-même la mise à jour de son serveur.
