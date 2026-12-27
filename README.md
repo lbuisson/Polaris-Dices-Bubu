@@ -6,11 +6,11 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-**Version 1.2.0** · [Journal des modifications](#journal-des-modifications) · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.2.0) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+**Version 1.2.1** · [Journal des modifications](#journal-des-modifications) · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.2.1) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
-Dix dés en acier marin patiné pour **Foundry VTT v14** et **Dice So Nice! 6.4.6 à 7.0.0**.
+Dix dés en acier marin patiné pour **Foundry VTT v14** et **Dice So Nice! 6.4.6 ou version ultérieure**.
 
-**Nouveautés de la 1.2.0** — Les huit finitions fonctionnent avec Dice So Nice! 7.0.0 et 6.4.6. Les inscriptions du D4 et les nombres à deux chiffres sont plus lisibles. Un trait plus épais distingue les 6 et les 9. **Abysses** conserve le bleu d’origine.
+**Nouveautés de la 1.2.1** — Vous pouvez activer les dés avec **Dice So Nice! 7.0.1**. Les dix dés et les huit finitions conservent leur apparence. Aucune migration n’est nécessaire.
 
 | Vous êtes… | Première utilisation | Mise à jour |
 | --- | --- | --- |
@@ -28,10 +28,10 @@ L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ
 ### 1. Installer les modules sur le serveur
 
 1. Depuis l’écran d’accueil de Foundry, hors partie, ouvrez **Modules** (*Add-on Modules* en anglais). Si le monde est ouvert, prévenez les joueurs avant de choisir **Paramètres → Retour à l’accueil**.
-2. Vérifiez la version de **Dice So Nice!**. Si vous avez déjà la 6.4.6 ou la 7.0.0, passez à l’étape 3. Pour une première installation, cliquez sur **Installer un module**, collez le manifeste de la 7.0.0 dans **URL du manifeste** et cliquez sur **Installer**. Vérifiez aussi les besoins de vos autres mondes.
+2. Vérifiez la version de **Dice So Nice!**. Si vous avez déjà la 6.4.6, la 7.0.0 ou la 7.0.1, passez à l’étape 3. Pour une première installation, cliquez sur **Installer un module**, collez le manifeste de la 7.0.1 dans **URL du manifeste** et cliquez sur **Installer**. Vérifiez aussi les besoins de vos autres mondes.
 
    ```text
-   https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.0.0/module/module.json
+   https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.0.1/module/module.json
    ```
 
 3. Revenez dans **Modules → Installer un module**. Pour **Polaris-Dices-Bubu**, collez l’adresse permanente ci-dessous dans **URL du manifeste**, en bas de la fenêtre.
@@ -40,7 +40,7 @@ L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ
    https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.json
    ```
 
-4. Cliquez sur **Installer**. Attendez la confirmation et vérifiez que **Polaris-Dices-Bubu 1.2.0** figure dans la liste. Conservez cette adresse pour les prochaines versions.
+4. Cliquez sur **Installer**. Attendez la confirmation et vérifiez que **Polaris-Dices-Bubu 1.2.1** figure dans la liste. Conservez cette adresse pour les prochaines versions.
 
 ### 2. Activer les dés dans le monde
 
@@ -51,19 +51,19 @@ L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ
 
 ## Mise à jour MJ
 
-**Depuis la 1.0.1 ou une version ultérieure**, utilisez le bouton de mise à jour du module. Le passage de la 1.0.1 à la 1.2.0 conserve le bleu Abysses. Inutile de ressaisir le manifeste ou de désinstaller le module.
+**Depuis la 1.0.1 ou une version ultérieure**, utilisez le bouton de mise à jour du module. Le passage de la 1.0.1 à la 1.2.1 conserve le bleu Abysses. Inutile de ressaisir le manifeste ou de désinstaller le module.
 
 1. Consultez les [notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest) et les consignes de migration. Hors séance, sauvegardez le monde et revenez à l’accueil de Foundry.
-2. Ouvrez **Modules**, recherchez **Polaris-Dices-Bubu** et cliquez sur **Vérifier les mises à jour** ou **Mettre à jour**. Vous pouvez conserver Dice So Nice! 6.4.6. Pour passer à la 7.0.0, mettez d’abord les dés à jour. Si la 7.0.0 est déjà présente, contrôlez après la mise à jour que les dés sont toujours activés dans le monde.
+2. Ouvrez **Modules**, recherchez **Polaris-Dices-Bubu** et cliquez sur **Vérifier les mises à jour** ou **Mettre à jour**. Vous pouvez conserver Dice So Nice! 6.4.6 ou 7.0.0. Pour passer à la 7.0.1, mettez d’abord les dés à jour. Si la 7.0.1 est déjà présente, mettez à jour les dés puis vérifiez leur activation.
 3. Attendez la fin du téléchargement. Contrôlez le numéro de version affiché. Si Foundry indique **À jour**, aucune autre installation n’est nécessaire.
-4. Relancez le monde, vérifiez que les deux modules sont actifs, puis demandez aux joueurs de recharger la partie. Faites un jet privé avec `/selfroll 1d4 + 1d20`.
+4. Relancez le monde, vérifiez que les deux modules sont actifs, puis demandez aux joueurs de recharger la partie. Les [notes de la 1.2.1](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.2.1) restent accessibles même si aucune fenêtre ne s’ouvre au lancement. Faites un jet privé avec `/selfroll 1d4 + 1d20`.
 
 **Vous utilisez encore la 1.0.0 ?** L’identifiant du module a changé. Sauvegardez vos données, désactivez l’ancien module de dés `polaris-dice` dans les mondes concernés, puis revenez à l’accueil. Dans **Modules**, faites un clic droit sur l’ancienne édition et choisissez **Désinstaller**. Gardez Dice So Nice! installé. Reprenez ensuite [l’installation MJ](#installation-mj). Chaque joueur devra sélectionner à nouveau le préréglage et le thème.
 
 <details>
 <summary>Installation ou mise à jour manuelle avec le ZIP</summary>
 
-1. Téléchargez [Polaris-Dices-Bubu-1.2.0.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.2.0/Polaris-Dices-Bubu-1.2.0.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.2.0). Les archives **Source code** de GitHub ne contiennent pas le module installable.
+1. Téléchargez [Polaris-Dices-Bubu-1.2.1.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.2.1/Polaris-Dices-Bubu-1.2.1.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.2.1). Les archives **Source code** de GitHub ne contiennent pas le module installable.
 2. Arrêtez Foundry. En cas de mise à jour, déplacez l’ancien dossier du module hors de `Data/modules` pour le sauvegarder.
 3. Extrayez le ZIP dans `Data/modules/Polaris-Dices-Bubu/`. Le fichier `Data/modules/Polaris-Dices-Bubu/module.json` doit se trouver directement dans ce dossier.
 4. Redémarrez Foundry et vérifiez l’activation des deux modules dans chaque monde.
@@ -74,7 +74,7 @@ L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ
 
 **Vous n’avez rien à installer sur votre ordinateur.** Une fois les deux modules activés par le MJ, rejoignez le monde avec votre compte.
 
-1. Avec **Dice So Nice! 7.0.0**, ouvrez l’onglet **Dice So Nice** de la barre latérale et cliquez sur **Ouvrir la config 3D**. Avec la 6.4.6, passez par **Paramètres → Paramètres de la partie → Dice So Nice! → Modifier mes dés**.
+1. Avec **Dice So Nice! 7.0.0 ou 7.0.1**, ouvrez l’onglet **Dice So Nice** de la barre latérale et cliquez sur **Ouvrir la config 3D**. Avec la 6.4.6, passez par **Paramètres → Paramètres de la partie → Dice So Nice! → Modifier mes dés**.
 2. Ouvrez **Apparence** et sélectionnez **Global** sous l’aperçu pour appliquer la même finition à tous vos dés.
 3. Dans **Préréglages de dés (faces)**, choisissez votre finition dans le groupe **Polaris-Dices-Bubu**. Par exemple, sélectionnez **Polaris-Dices-Bubu · Émeraude** pour le vert marin.
 4. Dans **Thème**, choisissez **Polaris-Dices-Bubu** pour les huit finitions. Laissez **Texture** sur **Aucun / Auto (Thème)**, **Matériau** sur **Auto (Thème / Texture)** et **Police** sur **Auto (Thème)**.
@@ -93,7 +93,7 @@ Le MJ met à jour le module sur le serveur. Une fois la partie relancée, rechar
 
 Cliquez sur une planche pour l’agrandir. Chacune montre les dix dés, la comparaison du D4 en lumière faible et les deux faces de la pièce DC.
 
-*Les planches de référence montrent les finitions de la 1.1.0 sur les formes natives de Dice So Nice. La mention « Textures 1.0.1 » désigne la base graphique. La 1.2.0 conserve ces fonds et renforce les inscriptions. Le rendu dépend de l’éclairage.*
+*Les planches de référence montrent les finitions de la 1.1.0 sur les formes natives de Dice So Nice. La mention « Textures 1.0.1 » désigne la base graphique. La 1.2.1 conserve ces fonds et les inscriptions renforcées de la 1.2.0. Le rendu dépend de l’éclairage.*
 
 | **01 · Abysses** — Acier bleu nuit (par défaut) | **02 · Réacteur** — Rouge industriel |
 | :---: | :---: |
@@ -143,6 +143,29 @@ L’éclairage et les préférences individuelles influencent le rendu, notammen
 ## Journal des modifications
 
 Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
+
+### 1.2.1 — 27 décembre 2026
+
+**🐛 Corrections**
+
+- Foundry pouvait empêcher l’activation des dés avec Dice So Nice! 7.0.1. Le manifeste ne bloque plus les versions supérieures à 7.0.0. Les dix dés, les huit finitions et les résultats des jets restent inchangés.
+
+**🎲 Pour le MJ**
+
+- Depuis l’accueil de Foundry, ouvrez **Modules** et mettez à jour **Polaris-Dices-Bubu** avant de passer à Dice So Nice! 7.0.1. Si cette version est déjà installée, mettez les dés à jour puis vérifiez que les deux modules sont actifs dans le monde.
+
+**👤 Pour les joueurs**
+
+- Rechargez la partie. Votre finition et vos réglages sont conservés.
+
+**🔄 Migration et mise à jour**
+
+- Aucune migration des données du monde n’est nécessaire. Depuis la 1.0.1, le [manifeste permanent](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.json) reste le même. Depuis la 1.0.0, suivez le [guide de réinstallation](https://github.com/lbuisson/Polaris-Dices-Bubu#mise-à-jour-mj).
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14 et Dice So Nice! 6.4.6 minimum. Aucun autre module ni système particulier n’est requis.
+- Tests automatisés hors serveur avec Foundry VTT 14.371, Dice So Nice! 6.4.6, 7.0.0 et 7.0.1, et Polaris 3.1 en 0.84.0. Les versions ultérieures de Dice So Nice! restent à vérifier.
 
 ### 1.2.0 — 27 décembre 2026
 

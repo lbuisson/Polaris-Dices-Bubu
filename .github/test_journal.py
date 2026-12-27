@@ -55,6 +55,13 @@ class Journal(unittest.TestCase):
         self.assertEqual(self.md.count("Github-Stats-Bubu/main/badges/dices-"), 3)
         self.assertEqual(self.md.count("Github-Stats-Bubu#classement-des-modules"), 3)
 
+    def test_dsn_dependency(self):
+        for compat in [dict(minimum="6.4.6", maximum="7.0.0"), dict(minimum="7.0.1"), {}]:
+            m = copy.deepcopy(self.m)
+            m["relationships"]["requires"][0]["compatibility"] = compat
+            with self.subTest(compat=compat), self.assertRaises(ValueError):
+                j.notes(self.md, m)
+
     def test_bad_metadata(self):
         for key in ["id", "title", "version", "url", "download", "changelog", "manifest", "readme", "bugs"]:
             with self.subTest(key=key), self.assertRaises(ValueError):
