@@ -1,5 +1,11 @@
 # Polaris-Dices-Bubu
 
+<!-- Polaris-Stats-Bubu · Conserver ce bloc lors des mises à jour. Avant toute suppression de publication, suivre https://github.com/lbuisson/Polaris-Stats-Bubu/blob/main/MAINTENANCE.md -->
+[![Téléchargements ZIP cumulés](https://raw.githubusercontent.com/lbuisson/Polaris-Stats-Bubu/main/badges/dices-total.svg)](https://github.com/lbuisson/Polaris-Stats-Bubu#classement-des-modules) [![Téléchargements ZIP de la version actuelle](https://raw.githubusercontent.com/lbuisson/Polaris-Stats-Bubu/main/badges/dices-version.svg)](https://github.com/lbuisson/Polaris-Stats-Bubu#classement-des-modules) [![Nouveaux téléchargements ZIP sur 30 jours](https://raw.githubusercontent.com/lbuisson/Polaris-Stats-Bubu/main/badges/dices-30j.svg)](https://github.com/lbuisson/Polaris-Stats-Bubu#classement-des-modules)
+
+[Statistiques et historique des téléchargements](https://github.com/lbuisson/Polaris-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
+<!-- /Polaris-Stats-Bubu -->
+
 **Version 1.1.0** · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
 Dix dés en acier marin patiné pour **Foundry VTT v14** et **Dice So Nice! 6.4.6**. Chaque joueur choisit sa finition. **Abysses** conserve le bleu d’origine. Seule la teinte du métal change. Les gravures, les coraux, les inserts cyan et les résultats des jets restent identiques. Les inscriptions du D4 sont agrandies pour faciliter la lecture au sommet.
