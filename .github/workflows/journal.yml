@@ -1,0 +1,40 @@
+name: Journal des modifications Foundry
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - module.json
+      - .github/journal.py
+      - .github/test_journal.py
+      - .github/workflows/journal.yml
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: journal-foundry
+  cancel-in-progress: false
+
+jobs:
+  journal:
+    if: >-
+      github.repository == 'lbuisson/Polaris-Dices-Bubu' &&
+      (github.ref == 'refs/heads/main' ||
+      (github.event_name == 'release' && !github.event.release.prerelease && !github.event.release.draft))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Tester la conservation des notes et la protection des fichiers
+        run: python3 -B .github/test_journal.py -v
+      - name: Vérifier la publication, synchroniser puis relire les notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B .github/journal.py --sync

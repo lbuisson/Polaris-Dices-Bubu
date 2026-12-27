@@ -6,9 +6,11 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-**Version 1.1.0** · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+**Version 1.1.0** · [Journal des modifications](#journal-des-modifications) · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.1.0) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
-Dix dés en acier marin patiné pour **Foundry VTT v14** et **Dice So Nice! 6.4.6**. Chaque joueur choisit sa finition. **Abysses** conserve le bleu d’origine. Seule la teinte du métal change. Les gravures, les coraux, les inserts cyan et les résultats des jets restent identiques. Les inscriptions du D4 sont agrandies pour faciliter la lecture au sommet.
+Dix dés en acier marin patiné pour **Foundry VTT v14** et **Dice So Nice! 6.4.6**.
+
+**Nouveautés de la 1.1.0** — Chaque joueur peut choisir parmi huit finitions. **Abysses** garde le bleu d’origine. Les inscriptions du D4 sont plus grandes et mieux contrastées. Les gravures, les coraux, les inserts cyan et les résultats des jets restent identiques.
 
 | Vous êtes… | Première utilisation | Mise à jour |
 | --- | --- | --- |
@@ -51,7 +53,7 @@ L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ
 
 **Depuis la 1.0.1 ou une version ultérieure**, utilisez le bouton de mise à jour du module. Le passage de la 1.0.1 à la 1.1.0 conserve le bleu Abysses. Inutile de ressaisir le manifeste ou de désinstaller le module.
 
-1. Hors séance, sauvegardez le monde et revenez à l’accueil de Foundry.
+1. Consultez les [notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest) et les consignes de migration. Hors séance, sauvegardez le monde et revenez à l’accueil de Foundry.
 2. Ouvrez **Modules**, recherchez **Polaris-Dices-Bubu** et cliquez sur **Vérifier les mises à jour** ou **Mettre à jour** sur sa ligne. Évitez **Tout mettre à jour** pour conserver Dice So Nice! en 6.4.6.
 3. Attendez la fin du téléchargement. Contrôlez le numéro de version affiché. Si Foundry indique **À jour**, aucune autre installation n’est nécessaire.
 4. Relancez le monde, vérifiez que les deux modules sont actifs, puis demandez aux joueurs de recharger la partie. Faites un jet privé avec `/selfroll 1d4 + 1d20`.
@@ -134,6 +136,77 @@ Cliquez sur une planche pour l’agrandir. Chacune montre les dix dés, la compa
 L’éclairage et les préférences individuelles influencent le rendu, notamment sur le D4. Si les couleurs diffèrent, vérifier les réglages par dé, les profils et les couleurs sauvegardées. Les plaques sont simulées par les textures et les cartes de relief.
 
 [Signaler un problème](https://github.com/lbuisson/Polaris-Dices-Bubu/issues) en précisant les versions de Foundry et de Dice So Nice, ainsi que la formule du jet.
+
+[Procédure de maintenance](MAINTENANCE.md) · [Guide de contribution](.github/CONTRIBUTING.md)
+
+## Journal des modifications
+
+Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
+
+### 1.1.0 — 26 décembre 2026
+
+**🆕 Nouveautés**
+
+- Huit finitions pour les dix dés. Le préréglage de la 1.0.1 conserve son bleu Abysses.
+
+**🔧 Améliorations**
+
+- Sur le D4, les chiffres et le symbole Ω sont agrandis d’environ 10 %. Une ombre améliore le contraste au sommet.
+- Les formes, les résultats du tchat, les effets de corrosion, le léviathan et les inserts cyan sont conservés.
+
+**🎲 Pour le MJ**
+
+- Après la mise à jour, vérifiez que les huit préréglages apparaissent dans le monde. Essayez `/selfroll 1d4 + 1d20` pour contrôler la lecture des dés en privé.
+
+**👤 Pour les joueurs**
+
+- Pour garder le bleu Abysses, rechargez la partie. Pour changer de couleur, [comparez les huit planches](https://github.com/lbuisson/Polaris-Dices-Bubu#les-huit-finitions) puis sauvegardez votre choix dans Dice So Nice. Il reste personnel.
+
+**🔄 Migration et mise à jour**
+
+- Depuis la 1.0.1, aucune migration des données ni nouvelle sélection du préréglage n’est nécessaire. Sauvegardez le monde avant la mise à jour habituelle.
+- Depuis la 1.0.0, l’identifiant a changé. Suivez la [procédure de réinstallation du MJ](https://github.com/lbuisson/Polaris-Dices-Bubu#mise-à-jour-mj) et sélectionnez à nouveau vos dés.
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14 uniquement, testé en 14.371. Dice So Nice! 6.4.6 est obligatoire. Aucun système de jeu particulier ni autre module n’est requis.
+
+**⚠️ Problèmes connus**
+
+- Les reflets peuvent encore gêner la lecture du D4 selon l’éclairage et l’angle de vue. Lisez le chiffre au sommet.
+
+### 1.0.1 — 19 décembre 2026 (date Git)
+
+**🔧 Améliorations**
+
+- Le module, les fichiers, le préréglage et le thème portent désormais le même nom, **Polaris-Dices-Bubu**. Les dix dés conservent leurs formes et leurs résultats.
+
+**🔄 Migration et mise à jour**
+
+- L’identifiant passe de `polaris-dice` à `Polaris-Dices-Bubu`. Sauvegardez le monde, retirez l’ancienne installation et installez le module avec le manifeste permanent. Chaque joueur doit sélectionner le nouveau préréglage et le thème.
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14 et Dice So Nice! 6.4.6. Le manifeste indique Foundry 14.371 comme version vérifiée.
+
+[Consulter les changements de la 1.0.1 dans Git](https://github.com/lbuisson/Polaris-Dices-Bubu/commit/ff120c5cb386fa8a64da6b97ffe3001c733e8ab9)
+
+### 1.0.0 — 19 décembre 2026 (date Git)
+
+**🆕 Nouveautés**
+
+- Première édition des dix dés en acier bleu patiné, avec coraux et inserts cyan. Le symbole Ω marque les faces hautes et remplace les zéros du D10 et du D100. La pièce oppose le léviathan à Ω.
+- Chaque joueur peut choisir ses dés sans modifier l’apparence de ceux des autres joueurs.
+
+**🔄 Migration et mise à jour**
+
+- Aucune migration pour une première installation. Cette édition utilisait l’ancien identifiant `polaris-dice`.
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14, testé en 14.371 avec Dice So Nice! 6.4.6.
+
+[Consulter le guide d’origine dans Git](https://github.com/lbuisson/Polaris-Dices-Bubu/blob/5bcca534343489efae9369776fa7e18902d34a03/README.md)
 
 ## Crédits
 
