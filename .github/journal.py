@@ -51,7 +51,7 @@ def validate(m):
     check(c["minimum"] == c["maximum"] == "14" and re.fullmatch(r"14\.\d+", c["verified"]),
           "Revoir la compatibilité Foundry")
     check(m["relationships"]["requires"] == [dict(id="dice-so-nice", type="module",
-          compatibility=dict(minimum="6.4.6", maximum="6.4.6"))], "Revoir la dépendance Dice So Nice")
+          compatibility=dict(minimum="6.4.6", maximum="7.0.0"))], "Revoir la dépendance Dice So Nice")
 
 
 def journal(md):
@@ -81,7 +81,7 @@ def notes(md, m):
     check(all(re.match(r"^- \S", body.strip()) for body in parts[2::2]), "Rubrique vide")
     check(set(labels).intersection(SECTIONS[:4]) and set(SECTIONS[6:8]) <= set(labels),
           "Décrire les changements, la migration et la compatibilité")
-    check(m["compatibility"]["verified"] in text and "6.4.6" in text, "Préciser les versions testées")
+    check(m["compatibility"]["verified"] in text and "6.4.6" in text and "7.0.0" in text, "Préciser les versions testées")
     check(START not in text and END not in text, "Marqueurs réservés")
     return stamp, f"## {heading}\n\n{text.strip()}\n\n[Historique complet]({URL}#journal-des-modifications)"
 
