@@ -1,10 +1,10 @@
 # Polaris-Dices-Bubu
 
-<!-- Polaris-Stats-Bubu · Conserver ce bloc lors des mises à jour. Avant toute suppression de publication, suivre https://github.com/lbuisson/Polaris-Stats-Bubu/blob/main/MAINTENANCE.md -->
-[![Téléchargements ZIP cumulés](https://raw.githubusercontent.com/lbuisson/Polaris-Stats-Bubu/main/badges/dices-total.svg)](https://github.com/lbuisson/Polaris-Stats-Bubu#classement-des-modules) [![Téléchargements ZIP de la version actuelle](https://raw.githubusercontent.com/lbuisson/Polaris-Stats-Bubu/main/badges/dices-version.svg)](https://github.com/lbuisson/Polaris-Stats-Bubu#classement-des-modules) [![Nouveaux téléchargements ZIP sur 30 jours](https://raw.githubusercontent.com/lbuisson/Polaris-Stats-Bubu/main/badges/dices-30j.svg)](https://github.com/lbuisson/Polaris-Stats-Bubu#classement-des-modules)
+<!-- Github-Stats-Bubu · Conserver ce bloc lors des mises à jour. Avant toute suppression de publication, suivre https://github.com/lbuisson/Github-Stats-Bubu/blob/main/MAINTENANCE.md -->
+[![Téléchargements ZIP cumulés](https://raw.githubusercontent.com/lbuisson/Github-Stats-Bubu/main/badges/dices-total.svg)](https://github.com/lbuisson/Github-Stats-Bubu#classement-des-modules) [![Téléchargements ZIP de la version actuelle](https://raw.githubusercontent.com/lbuisson/Github-Stats-Bubu/main/badges/dices-version.svg)](https://github.com/lbuisson/Github-Stats-Bubu#classement-des-modules) [![Nouveaux téléchargements ZIP sur 30 jours](https://raw.githubusercontent.com/lbuisson/Github-Stats-Bubu/main/badges/dices-30j.svg)](https://github.com/lbuisson/Github-Stats-Bubu#classement-des-modules)
 
-[Statistiques et historique des téléchargements](https://github.com/lbuisson/Polaris-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
-<!-- /Polaris-Stats-Bubu -->
+[Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
+<!-- /Github-Stats-Bubu -->
 
 **Version 1.1.0** · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
