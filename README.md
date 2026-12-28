@@ -6,11 +6,11 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-**Version 1.3.0** · [Journal des modifications](#journal-des-modifications) · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.3.0) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+**Version 1.3.1** · [Journal des modifications](#journal-des-modifications) · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.3.1) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
 Dix dés en acier marin patiné pour **Foundry VTT v14** et **Dice So Nice! 6.4.6 ou version ultérieure**.
 
-**Nouveautés de la 1.3.0** — Le MJ peut activer séparément [les animations et les sons](#effets-des-tests-polaris) pour cinq résultats de tests Polaris. Les deux options sont désactivées par défaut.
+**Nouveautés de la 1.3.1** — Des gravures plus lisibles et des [effets plus courts](#effets-des-tests-polaris) pour enchaîner les jets. Vos réglages et vos finitions sont conservés.
 
 | Vous êtes… | Première utilisation | Mise à jour |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ
    https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.json
    ```
 
-4. Cliquez sur **Installer**. Attendez la confirmation et vérifiez que **Polaris-Dices-Bubu 1.3.0** figure dans la liste. Conservez cette adresse pour les prochaines versions.
+4. Cliquez sur **Installer**. Attendez la confirmation et vérifiez que **Polaris-Dices-Bubu 1.3.1** figure dans la liste. Conservez cette adresse pour les prochaines versions.
 
 ### 2. Activer les dés dans le monde
 
@@ -51,7 +51,7 @@ L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ
 
 ## Mise à jour MJ
 
-**Depuis la 1.0.1 ou une version ultérieure**, utilisez le bouton de mise à jour du module. Le passage de la 1.0.1 à la 1.3.0 conserve le bleu Abysses. Inutile de ressaisir le manifeste ou de désinstaller le module.
+**Depuis la 1.0.1 ou une version ultérieure**, utilisez le bouton de mise à jour du module. Le passage de la 1.0.1 à la 1.3.1 conserve le bleu Abysses. Inutile de ressaisir le manifeste ou de désinstaller le module.
 
 1. Consultez les [notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest) et les consignes de migration. Hors séance, sauvegardez le monde et revenez à l’accueil de Foundry.
 2. Ouvrez **Modules**, recherchez **Polaris-Dices-Bubu** et cliquez sur **Vérifier les mises à jour** ou **Mettre à jour**. Vous pouvez conserver Dice So Nice! 6.4.6 ou 7.0.0. Pour passer à la 7.0.1, mettez d’abord les dés à jour. Si la 7.0.1 est déjà présente, mettez à jour les dés puis vérifiez leur activation.
@@ -63,7 +63,7 @@ L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ
 <details>
 <summary>Installation ou mise à jour manuelle avec le ZIP</summary>
 
-1. Téléchargez [Polaris-Dices-Bubu-1.3.0.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.3.0/Polaris-Dices-Bubu-1.3.0.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.3.0). Les archives **Source code** de GitHub ne contiennent pas le module installable.
+1. Téléchargez [Polaris-Dices-Bubu-1.3.1.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.3.1/Polaris-Dices-Bubu-1.3.1.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.3.1). Les archives **Source code** de GitHub ne contiennent pas le module installable.
 2. Arrêtez Foundry. En cas de mise à jour, déplacez l’ancien dossier du module hors de `Data/modules` pour le sauvegarder.
 3. Extrayez le ZIP dans `Data/modules/Polaris-Dices-Bubu/`. Le fichier `Data/modules/Polaris-Dices-Bubu/module.json` doit se trouver directement dans ce dossier.
 4. Redémarrez Foundry et vérifiez l’activation des deux modules dans chaque monde.
@@ -72,9 +72,9 @@ L’administrateur installe les modules **une seule fois sur le serveur**. Le MJ
 
 ## Journal du MJ
 
-Chaque MJ voit le journal une fois par version dans chaque monde. Fermez d’abord le journal de Calendaria s’il est ouvert. Au premier lancement de cette version, la 1.3.0 et la 1.2.2 sont dépliées. Par la suite, les nouveautés depuis votre dernière consultation sont dépliées automatiquement.
+Chaque MJ voit le journal une fois par version dans chaque monde. Fermez d’abord le journal de Calendaria s’il est ouvert. Au premier lancement de cette version, la 1.3.1 et la 1.3.0 sont dépliées. Par la suite, les nouveautés depuis votre dernière consultation sont dépliées automatiquement.
 
-Pour relire une version, ouvrez **Paramètres de la partie → Polaris-Dices-Bubu → Journal des modifications**, puis cliquez sur son numéro. L’historique est inclus dans le module. Seul le lien vers la [publication GitHub](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.3.0) demande un accès à Internet.
+Pour relire une version, ouvrez **Paramètres de la partie → Polaris-Dices-Bubu → Journal des modifications**, puis cliquez sur son numéro. L’historique est inclus dans le module. Seul le lien vers la [publication GitHub](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.3.1) demande un accès à Internet.
 
 ## Effets des tests Polaris
 
@@ -83,13 +83,15 @@ Dans **Paramètres de la partie → Configurer les paramètres → Polaris-Dices
 - **Activer les effets visuels** ajoute une animation autour du D20. Les éclairs produisent des variations lumineuses rapides. Laissez cette option décochée en cas de sensibilité aux flashs.
 - **Activer les effets sonores** ajoute un bruitage. Chaque participant peut régler le volume de l’interface de Foundry. Les bruits de roulement habituels se règlent dans Dice So Nice!
 
-| Résultat | Animation | Son |
-| --- | --- | --- |
-| Réussite | Balayage sonar | Écho sonar |
-| Réussite critique | Apparition du léviathan | Chant de baleine |
-| Échec | Fermeture du diaphragme | Perte de puissance |
-| Échec critique | Éclairs bleus | Tonnerre |
-| Catastrophe | Tempête du flux | Grondement et bulles |
+| Résultat | Animation | Son | Durée |
+| --- | --- | --- | ---: |
+| Réussite | Balayage sonar | Écho sonar | 0,9 s |
+| Réussite critique | Apparition du léviathan | Chant de baleine | 2,8 s |
+| Échec | Fermeture du diaphragme | Perte de puissance | 0,8 s |
+| Échec critique | Éclairs bleus | Tonnerre | 1,8 s |
+| Catastrophe | Tempête du flux | Grondement et bulles | 3,2 s |
+
+Un nouveau lancer coupe le décor précédent. Aux bords, le décor se resserre autour du dé. Si la place manque, le résultat reste prioritaire.
 
 **Pour essayer**, choisissez une finition Polaris dans Dice So Nice! et lancez un test public depuis une fiche du système Polaris 3.1. L’effet attend la fin du lancer et, si nécessaire, le second D20. Un Ω seul ne suffit pas à reconnaître une catastrophe. Les jets privés, aveugles, les commandes simples et les tests sans résultat identifiable restent sans effet additionnel. Gardez la partie au premier plan. Si plusieurs jets se terminent ensemble, le dernier effet prend le relais pour éviter la superposition des sons et des animations. Les résultats restent dans la discussion.
 
@@ -116,7 +118,7 @@ Le MJ met à jour le module sur le serveur. Une fois la partie relancée, rechar
 
 Cliquez sur une planche pour l’agrandir. Chacune montre les dix dés, la comparaison du D4 en lumière faible et les deux faces de la pièce DC.
 
-*Les planches de référence montrent les finitions de la 1.1.0 sur les formes natives de Dice So Nice. La mention « Textures 1.0.1 » désigne la base graphique. La 1.3.0 conserve ces fonds et les inscriptions renforcées de la 1.2.0. Le rendu dépend de l’éclairage.*
+*Les planches de référence montrent les finitions de la 1.1.0 sur les formes natives de Dice So Nice. La mention « Textures 1.0.1 » désigne la base graphique. La 1.3.1 conserve ces fonds et améliore le contraste des inscriptions. Le rendu dépend de l’éclairage.*
 
 | **01 · Abysses** — Acier bleu nuit (par défaut) | **02 · Réacteur** — Rouge industriel |
 | :---: | :---: |
@@ -166,6 +168,33 @@ L’éclairage et les préférences individuelles influencent le rendu, notammen
 ## Journal des modifications
 
 Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
+
+### 1.3.1 — 28 décembre 2026
+
+**🔧 Améliorations**
+
+- Le sonar de réussite dure 0,9 s et la panne 0,8 s. Le léviathan reste 2,8 s, les éclairs 1,8 s et la tempête du flux 3,2 s. Les cinq bruitages se terminent en fondu.
+- Les inscriptions au sommet du D4 sont plus grandes. Les nombres à deux chiffres et les omégas se détachent mieux du métal. Le trait sous les 6 et les 9 isolés est plus marqué.
+
+**🐛 Corrections**
+
+- Le décor s’adapte à la taille du dé et à la place disponible au bord de l’écran. Les deux D20 d’un test restent dégagés. Un nouveau lancer interrompt le décor précédent.
+
+**🎲 Pour le MJ**
+
+- Vous gardez vos deux réglages indépendants pour les animations et les sons. Les deux restent désactivés par défaut. En cas de sensibilité aux flashs, laissez les animations désactivées.
+
+**👤 Pour les joueurs**
+
+- Rechargez la partie et gardez votre finition. Vous pouvez relancer immédiatement, sans attendre la fin d’un effet.
+
+**🔄 Migration et mise à jour**
+
+- Aucune migration depuis la 1.3.0. Sauvegardez le monde avant la mise à jour habituelle par manifeste. Les dix dés, les huit finitions et les résultats des jets sont conservés.
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14 et Dice So Nice! 6.4.6 minimum. Contrôles automatisés avec Foundry 14.371, Dice So Nice! 6.4.6, 7.0.0 et 7.0.1 et Polaris 3.1 en version 0.85.0. Seuls les effets nécessitent le système Polaris 3.1.
 
 ### 1.3.0 — 28 décembre 2026
 
