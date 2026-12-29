@@ -6,11 +6,11 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-**Version 1.4.1** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.1) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+**Version 1.4.2** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.2) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
 [Présentation](#présentation-rapide) · [Installation et mise à jour](#installation-et-mise-à-jour) · [Manuel utilisateur](#manuel-utilisateur) · [Journal des modifications](#journal-des-modifications) · [Crédits](#crédits)
 
-**Nouveautés de la 1.4.1** — Quand deux joueurs lancent leurs dés presque en même temps, les [effets Polaris](#effets-des-tests-polaris) du premier jet laissent place au suivant. Vos [préférences](#mes-préférences) restent inchangées.
+**Nouveautés de la 1.4.2** — Un changement de difficulté pendant le lancer ne modifie plus les [effets du test](#effets-des-tests-polaris). Les effets s’arrêtent en quittant la scène. Les [journaux du MJ](#journal-du-mj) s’ouvrent à tour de rôle.
 
 ## Présentation rapide
 
@@ -28,7 +28,7 @@ Personnalisez vos jets dans Foundry VTT avec **dix dés en acier patiné** et **
 
 ## Installation et mise à jour
 
-**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. La 1.4.1 a été essayée en jeu avec Dice So Nice! 7.0.1 et Polaris 3.1 en versions 0.85.0 et 0.87.0. Les contrôles avec Dice So Nice! 6.4.6 et 7.0.0 ont été réalisés hors serveur. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
+**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. Essais en partie avec Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 3.1 en version 0.87.0. Les contrôles automatisés couvrent Dice So Nice! 6.4.6, 7.0.0, 7.0.1 et 7.1.0. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
 
 ### Installation MJ
 
@@ -60,7 +60,7 @@ https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.0.1/module/module.jso
 
 ### Mise à jour MJ
 
-**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.4.1. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
+**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.4.2. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
 
 1. Consultez les [notes de publication](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest), prévenez le groupe et sauvegardez le monde hors séance.
 2. Revenez à l’accueil. Dans **Modules**, recherchez **Polaris-Dices-Bubu**, puis choisissez **Vérifier les mises à jour** ou **Mettre à jour**. Si vous prévoyez de passer à Dice So Nice! 7.0.1, mettez d’abord les dés à jour.
@@ -77,7 +77,7 @@ L’identifiant a changé en 1.0.1. Sauvegardez vos données, désactivez `polar
 <details>
 <summary>Installation ou mise à jour manuelle avec le ZIP</summary>
 
-1. Téléchargez [Polaris-Dices-Bubu-1.4.1.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.4.1/Polaris-Dices-Bubu-1.4.1.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.1). Les archives **Source code** de GitHub ne contiennent pas le module installable.
+1. Téléchargez [Polaris-Dices-Bubu-1.4.2.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.4.2/Polaris-Dices-Bubu-1.4.2.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.2). Les archives **Source code** de GitHub ne contiennent pas le module installable.
 2. Arrêtez Foundry. En cas de mise à jour, déplacez l’ancien dossier du module hors de `Data/modules` pour le sauvegarder.
 3. Extrayez le ZIP dans `Data/modules/Polaris-Dices-Bubu/`. Le fichier `Data/modules/Polaris-Dices-Bubu/module.json` doit se trouver directement dans ce dossier.
 4. Redémarrez Foundry et vérifiez l’activation des deux modules dans chaque monde.
@@ -246,11 +246,13 @@ Le décor s’adapte à la place disponible et laisse les faces dégagées. Il p
 
 **Quand les jets se suivent** — Si deux tests s’affichent l’un après l’autre, chacun peut jouer son effet. S’ils se chevauchent, le plus récent prend le relais. Par exemple, si un D6 arrive pendant l’apparition du léviathan, le décor s’efface et le chant s’arrête en douceur. Un chant encore en chargement est annulé. Le résultat des deux jets reste dans le tchat. Les jets privés n’interrompent pas les effets publics.
 
+**En cours de partie** — Si le MJ change la difficulté pendant le lancer, les effets gardent le seuil du test initial. Un seuil incertain laisse le résultat dans le tchat sans effet. Un changement de scène ou de pont interrompt le son et l’animation sur les écrans concernés.
+
 Si vous changez d’onglet, les effets en attente sont annulés. En revenant à la partie, vous pouvez lire les résultats dans le tchat.
 
 ### Journal du MJ
 
-Chaque MJ voit le journal une fois par version dans chaque monde. Fermez d’abord celui de Calendaria s’il est ouvert. À la première consultation, les deux dernières versions sont dépliées. Ensuite, seules les versions manquées le sont. Les joueurs ne reçoivent aucune fenêtre automatique.
+Chaque MJ voit le journal une fois par version dans chaque monde. Si plusieurs modules ont été mis à jour, fermez chaque journal pour découvrir le suivant. Cette coordination couvre les Dés, Calendaria, la Station et Le Septième Bol. Vous pouvez jouer pendant la lecture. À la première consultation, les deux dernières versions sont dépliées. Ensuite, seules les versions manquées le sont. Les joueurs ne reçoivent aucune fenêtre automatique.
 
 Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu → Journal des modifications** et cliquez sur le numéro souhaité. Les notes sont incluses dans le module.
 
@@ -284,6 +286,30 @@ Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Param
 ## Journal des modifications
 
 Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
+
+### 1.4.2 — 29 décembre 2026
+
+**🐛 Corrections**
+
+- Changer la difficulté pendant que le D20 roule ne change plus le bruitage ou l’animation du test en cours. Si les informations du jet ne suffisent pas, le tchat reste la référence et les effets se taisent.
+- Quand vous quittez une scène, le décor et le bruitage du jet s’arrêtent sur votre écran. Un effet en attente ne réapparaît pas sur le pont suivant.
+
+**🎲 Pour le MJ**
+
+- Au lancement du monde, les journaux des Dés, de Calendaria, de la Station et du Septième Bol se présentent à tour de rôle. Chaque MJ peut relire les nouveautés des Dés depuis les paramètres. Les joueurs ne reçoivent aucune fenêtre automatique.
+
+**🔄 Migration et mise à jour**
+
+- Aucune migration nécessaire depuis la 1.4.1. Sauvegardez le monde, mettez les Dés à jour depuis Foundry et relancez la partie. Les finitions et les préférences restent inchangées.
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14 et Dice So Nice! 6.4.6 minimum. Le système Polaris 3.1 est requis uniquement pour les effets des tests.
+- Essais en monde isolé avec deux MJ et deux joueurs sous Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 3.1 en version 0.87.0. Contrôles automatisés supplémentaires avec Dice So Nice! 6.4.6, 7.0.0 et 7.0.1.
+
+**⚠️ Problèmes connus**
+
+- Si le système ne fournit aucun seuil final ni difficulté individuelle, les Dés utilisent la difficulté à la création du message. Un changement entre le calcul du test et la création du message reste indétectable.
 
 ### 1.4.1 — 29 décembre 2026
 
