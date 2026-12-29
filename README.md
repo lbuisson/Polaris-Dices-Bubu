@@ -6,11 +6,11 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-**Version 1.4.0** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.0) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+**Version 1.4.1** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.1) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
 [Présentation](#présentation-rapide) · [Installation et mise à jour](#installation-et-mise-à-jour) · [Manuel utilisateur](#manuel-utilisateur) · [Journal des modifications](#journal-des-modifications) · [Crédits](#crédits)
 
-**Nouveautés de la 1.4.0** — Le MJ peut réserver les effets aux critiques et aux catastrophes. Chaque participant peut [adapter le volume, la lumière et la durée](#mes-préférences) et [essayer les effets en privé](#tester-les-effets-polaris).
+**Nouveautés de la 1.4.1** — Quand deux joueurs lancent leurs dés presque en même temps, les [effets Polaris](#effets-des-tests-polaris) du premier jet laissent place au suivant. Vos [préférences](#mes-préférences) restent inchangées.
 
 ## Présentation rapide
 
@@ -28,7 +28,7 @@ Personnalisez vos jets dans Foundry VTT avec **dix dés en acier patiné** et **
 
 ## Installation et mise à jour
 
-**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. La 1.4.0 a été essayée en jeu avec Dice So Nice! 7.0.1 et Polaris 3.1 en version 0.85.0. Les contrôles avec Dice So Nice! 6.4.6 et 7.0.0 ont été réalisés hors serveur. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
+**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. La 1.4.1 a été essayée en jeu avec Dice So Nice! 7.0.1 et Polaris 3.1 en versions 0.85.0 et 0.87.0. Les contrôles avec Dice So Nice! 6.4.6 et 7.0.0 ont été réalisés hors serveur. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
 
 ### Installation MJ
 
@@ -60,7 +60,7 @@ https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.0.1/module/module.jso
 
 ### Mise à jour MJ
 
-**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.4.0. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
+**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.4.1. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
 
 1. Consultez les [notes de publication](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest), prévenez le groupe et sauvegardez le monde hors séance.
 2. Revenez à l’accueil. Dans **Modules**, recherchez **Polaris-Dices-Bubu**, puis choisissez **Vérifier les mises à jour** ou **Mettre à jour**. Si vous prévoyez de passer à Dice So Nice! 7.0.1, mettez d’abord les dés à jour.
@@ -77,7 +77,7 @@ L’identifiant a changé en 1.0.1. Sauvegardez vos données, désactivez `polar
 <details>
 <summary>Installation ou mise à jour manuelle avec le ZIP</summary>
 
-1. Téléchargez [Polaris-Dices-Bubu-1.4.0.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.4.0/Polaris-Dices-Bubu-1.4.0.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.0). Les archives **Source code** de GitHub ne contiennent pas le module installable.
+1. Téléchargez [Polaris-Dices-Bubu-1.4.1.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.4.1/Polaris-Dices-Bubu-1.4.1.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.1). Les archives **Source code** de GitHub ne contiennent pas le module installable.
 2. Arrêtez Foundry. En cas de mise à jour, déplacez l’ancien dossier du module hors de `Data/modules` pour le sauvegarder.
 3. Extrayez le ZIP dans `Data/modules/Polaris-Dices-Bubu/`. Le fichier `Data/modules/Polaris-Dices-Bubu/module.json` doit se trouver directement dans ce dossier.
 4. Redémarrez Foundry et vérifiez l’activation des deux modules dans chaque monde.
@@ -242,7 +242,11 @@ Si tous les boutons sont grisés, vérifiez la fréquence, les deux cases du MJ 
 
 **Pourquoi le même Ω peut-il produire deux effets différents ?** Dans la partie de démonstration, avec une chance de 12, un 20 suivi d’un 3 a donné un échec critique avec des éclairs. Un 20 suivi d’un 9 a déclenché la tempête du flux. C’est le résultat du test Polaris qui détermine l’effet.
 
-Le décor s’adapte à la place disponible et laisse les faces dégagées. Il peut être réduit ou omis sur un plateau trop petit. Un nouveau lancer public interrompt l’animation précédente. Les cinq sons se terminent en fondu.
+Le décor s’adapte à la place disponible et laisse les faces dégagées. Il peut être réduit ou omis sur un plateau trop petit. Les cinq sons se terminent en fondu.
+
+**Quand les jets se suivent** — Si deux tests s’affichent l’un après l’autre, chacun peut jouer son effet. S’ils se chevauchent, le plus récent prend le relais. Par exemple, si un D6 arrive pendant l’apparition du léviathan, le décor s’efface et le chant s’arrête en douceur. Un chant encore en chargement est annulé. Le résultat des deux jets reste dans le tchat. Les jets privés n’interrompent pas les effets publics.
+
+Si vous changez d’onglet, les effets en attente sont annulés. En revenant à la partie, vous pouvez lire les résultats dans le tchat.
 
 ### Journal du MJ
 
@@ -280,6 +284,30 @@ Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Param
 ## Journal des modifications
 
 Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
+
+### 1.4.1 — 29 décembre 2026
+
+**🐛 Corrections**
+
+- Quand plusieurs personnes lancent leurs dés à la suite, le décor du jet précédent s’efface dès que les dés suivants apparaissent. Un son encore en chargement ne démarre plus pendant le lancer suivant.
+- Si deux jets se chevauchent, le premier ne reprend plus la place du second. Les jets affichés l’un après l’autre gardent chacun leur effet. Le passage à un autre onglet annule les effets en attente.
+
+**🎲 Pour le MJ**
+
+- Vous pouvez garder les réglages actuels. Pour vérifier le changement, faites suivre un test simple public par un lancer public de D6 pendant que le D20 roule. Le D6 doit rester dégagé et silencieux côté effets Polaris.
+
+**👤 Pour les joueurs**
+
+- Un bruitage interrompu s’éteint en fondu bref. Les sons de roulement restent gérés par Dice So Nice! Les jets privés, personnels et aveugles restent sans effet Polaris.
+
+**🔄 Migration et mise à jour**
+
+- Aucune migration depuis la 1.4.0. Sauvegardez le monde, mettez le module à jour par le manifeste et rechargez la partie. Les finitions, les préférences et les résultats des jets sont conservés.
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14 et Dice So Nice! 6.4.6 minimum. Les effets des tests nécessitent le système Polaris 3.1. Les dix dés restent utilisables sans ce système.
+- Recette multijoueur sous Foundry 14.371 avec Dice So Nice! 7.0.1 et Polaris 3.1 en versions 0.85.0 et 0.87.0. Contrôles supplémentaires hors serveur avec Dice So Nice! 6.4.6 et 7.0.0.
 
 ### 1.4.0 — 29 décembre 2026
 
