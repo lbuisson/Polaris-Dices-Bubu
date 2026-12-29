@@ -14,7 +14,7 @@
 
 ## Présentation rapide
 
-Personnalisez vos jets dans Foundry VTT avec **dix dés en acier patiné** et **huit finitions**. Chaque joueur choisit sa couleur. Les formes de Dice So Nice! et les résultats des jets sont conservés. Dans le système **Polaris 3.1**, le MJ peut aussi activer des animations et des sons pour les tests publics.
+Personnalisez vos jets dans Foundry VTT avec **dix dés en acier patiné** et **huit finitions**. Chaque joueur choisit sa couleur. Les formes de Dice So Nice! et les résultats des jets sont conservés. Avec le système **Polaris 3.1**, le MJ peut aussi activer des animations et des sons pour les tests simples publics.
 
 [![Les dix dés en finition Abysses dans l’aperçu de Dice So Nice!](docs/captures/1.3.1/abysses.jpg)](docs/captures/1.3.1/abysses.jpg)
 
@@ -23,7 +23,7 @@ Personnalisez vos jets dans Foundry VTT avec **dix dés en acier patiné** et **
 | Vous souhaitez… | Accès direct |
 | --- | --- |
 | Préparer une partie en tant que MJ | [Installer](#installation-mj) · [Mettre à jour](#mise-à-jour-mj) · [Activer le son ou les animations](#effets-des-tests-polaris) |
-| Jouer avec vos dés | [Choisir votre finition](#configuration-pj) · [Comparer les huit couleurs](#les-huit-finitions) · [Lire Ω et le D100](#lire-les-dés) |
+| Jouer avec vos dés | [Choisir votre finition](#configuration-pj) · [Comparer les huit couleurs](#les-huit-finitions) · [Lire Ω et le D100](#lire-les-dés) · [Après une mise à jour](#mise-à-jour-pj) |
 | Résoudre une difficulté | [Dépannage](#dépannage) · [Relire les nouveautés](#journal-du-mj) |
 
 ## Installation et mise à jour
@@ -43,8 +43,8 @@ L’administrateur installe les modules une fois sur le serveur. Le MJ les activ
    https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.json
    ```
 
-3. <a id="2-activer-les-dés-dans-le-monde"></a>Vérifiez que **Polaris-Dices-Bubu** apparaît dans la liste. Lancez votre monde et connectez-vous comme MJ.
-4. Dans **Paramètres → Gestion des modules**, cochez **Dice So Nice!** et **Polaris-Dices-Bubu**. Enregistrez et acceptez le rechargement.
+3. Vérifiez que **Polaris-Dices-Bubu** apparaît dans la liste des modules installés.
+4. <a id="2-activer-les-dés-dans-le-monde"></a>Lancez le monde et connectez-vous comme MJ. Dans **Paramètres → Gestion des modules**, cochez **Dice So Nice!** et **Polaris-Dices-Bubu**. Enregistrez et acceptez le rechargement.
 5. [Configurez vos propres dés](#configuration-pj) et transmettez le [guide des joueurs](https://github.com/lbuisson/Polaris-Dices-Bubu#configuration-pj) à votre groupe.
 
 <details>
@@ -65,7 +65,7 @@ https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.0.1/module/module.jso
 1. Consultez les [notes de publication](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest), prévenez le groupe et sauvegardez le monde hors séance.
 2. Revenez à l’accueil. Dans **Modules**, recherchez **Polaris-Dices-Bubu**, puis choisissez **Vérifier les mises à jour** ou **Mettre à jour**. Si vous prévoyez de passer à Dice So Nice! 7.0.1, mettez d’abord les dés à jour.
 3. Vérifiez le numéro de version, relancez le monde et contrôlez l’activation des deux modules. Le [journal du MJ](#journal-du-mj) présente les nouveautés.
-4. Demandez aux joueurs de recharger la partie. Faites un jet de contrôle avec `/selfroll 1d4 + 1d20`.
+4. Demandez aux joueurs de recharger la partie. Vérifiez la finition et la lecture du D4 avec `/selfroll 1d4 + 1d20`. Ce jet privé ne déclenche aucun [effet Polaris](#effets-des-tests-polaris).
 
 <details>
 <summary>Ancienne version 1.0.0 avec l’identifiant polaris-dice</summary>
@@ -92,13 +92,13 @@ Connectez-vous avec votre compte. Le MJ suit les mêmes étapes pour ses propres
 
 1. **Dice So Nice! 7** — Dans la barre latérale, ouvrez **Dice So Nice → Ouvrir la config 3D**. En 6.4.6, passez par **Paramètres → Paramètres de la partie → Dice So Nice! → Modifier mes dés**.
 2. Dans **Apparence**, gardez **All dice** (*Global* selon la version) pour appliquer la même couleur aux dix dés. Cliquez sur un dé dans l’aperçu uniquement si vous souhaitez le personnaliser séparément.
-3. Dans **Préréglages de dés (faces)**, choisissez par exemple **Polaris-Dices-Bubu · Émeraude**. Dans **Thème**, sélectionnez **Polaris-Dices-Bubu** quelle que soit la finition.
+3. Dans **Préréglages de dés (faces)**, choisissez **Polaris-Dices-Bubu · Abysses** pour reproduire la capture ou sélectionnez une autre [finition](#les-huit-finitions). Dans **Thème**, sélectionnez **Polaris-Dices-Bubu** quelle que soit la finition.
 4. Laissez la texture, le matériau, l’encre et la police suivre le thème. Cliquez sur **Jet de test**, puis sur **Sauvegarder**.
 5. Saisissez `/selfroll 1d4 + 1d20 + 1d100` dans le tchat. Vous seul voyez ce jet. Pour essayer la pièce, utilisez `/selfroll 4dc`.
 
 [![Modifier mes dés en version 7.0.1 avec le préréglage Abysses et le thème commun Polaris-Dices-Bubu](docs/captures/1.3.1/apparence.jpg)](docs/captures/1.3.1/apparence.jpg)
 
-**Pour changer de couleur**, modifiez uniquement **Préréglages de dés (faces)**. Votre choix reste personnel.
+*Dice So Nice! 7.0.1 avec Polaris-Dices-Bubu 1.3.1. Pour passer du bleu Abysses au vert Émeraude, changez uniquement le préréglage et sauvegardez. Le thème reste commun aux huit finitions. Votre choix reste personnel.*
 
 ### Mise à jour PJ
 
@@ -177,17 +177,25 @@ Dans **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu**, le MJ 
 
 ![Réglages du MJ avec le journal et les deux cases activées pour la démonstration](docs/captures/1.3.1/reglages-mj.jpg)
 
-**Pour essayer les effets**, sélectionnez une finition Polaris puis lancez un **test public depuis une fiche du système Polaris 3.1**. Gardez la partie au premier plan. L’effet attend la fin du lancer et, si nécessaire, le second D20. Les jets privés, aveugles, les commandes simples et les résultats non reconnus restent sans effet supplémentaire.
+*Les deux effets sont activés sur cette capture de la 1.3.1. Pour garder le son seul, décochez « Activer les effets visuels » et sauvegardez.*
 
-| En jeu | Résultat et animation | Bruitage | Durée |
-| :---: | --- | --- | ---: |
-| <img src="docs/captures/1.3.1/sonar.jpg" width="144" alt="Balayage sonar autour du D20"> | **Réussite**<br>Balayage sonar | Écho sonar | 0,9 s |
-| <img src="docs/captures/1.3.1/leviathan.jpg" width="144" alt="Apparition du léviathan autour du D20"> | **Réussite critique**<br>Apparition du léviathan | Chant de baleine | 2,8 s |
-| <img src="docs/captures/1.3.1/panne.jpg" width="144" alt="Fermeture du diaphragme autour du D20"> | **Échec**<br>Fermeture du diaphragme | Perte de puissance | 0,8 s |
-| <img src="docs/captures/1.3.1/eclairs.jpg" width="144" alt="Éclairs bleus autour du D20"> | **Échec critique**<br>Éclairs bleus | Tonnerre | 1,8 s |
-| <img src="docs/captures/1.3.1/flux.jpg" width="144" alt="Tempête du flux autour du D20"> | **Catastrophe**<br>Tempête du flux | Grondement et bulles | 3,2 s |
+**Pour tester en partie**
 
-*Captures en cours de jet, recadrées autour du dé principal. Le résultat complet reste dans le tchat.*
+1. Le MJ active au moins une des deux options. Le lanceur choisit une finition Polaris pour son D20.
+2. Depuis une fiche du système Polaris 3.1, lancez un **test simple en mode public**. Gardez la partie au premier plan jusqu’à l’arrêt des dés.
+3. Comparez le résultat du tchat au tableau. Le module attend le second D20 si le système en demande un. Les jets privés ou aveugles, les commandes comme `/roll 1d20` et les résultats non reconnus ne déclenchent aucun effet Polaris.
+
+| Aperçu | Résultat et durée |
+| :---: | --- |
+| <img src="docs/captures/1.3.1/sonar.jpg" width="116" alt="Balayage sonar autour du D20"> | **Réussite** · 0,9 s<br>Balayage sonar<br>Son · écho sonar |
+| <img src="docs/captures/1.3.1/leviathan.jpg" width="116" alt="Apparition du léviathan autour du D20"> | **Réussite critique** · 2,8 s<br>Apparition du léviathan<br>Son · chant de baleine |
+| <img src="docs/captures/1.3.1/panne.jpg" width="116" alt="Fermeture du diaphragme autour du D20"> | **Échec** · 0,8 s<br>Fermeture du diaphragme<br>Son · perte de puissance |
+| <img src="docs/captures/1.3.1/eclairs.jpg" width="116" alt="Éclairs bleus autour du D20"> | **Échec critique** · 1,8 s<br>Éclairs bleus<br>Son · tonnerre |
+| <img src="docs/captures/1.3.1/flux.jpg" width="116" alt="Tempête du flux autour du D20"> | **Catastrophe** · 3,2 s<br>Tempête du flux<br>Son · grondement et bulles |
+
+*Captures de la 1.3.1 recadrées autour du dé principal. Cliquez sur une image pour l’agrandir.*
+
+**Pourquoi le même Ω peut-il produire deux effets différents ?** Dans la partie de démonstration, avec une chance de 12, un 20 suivi d’un 3 a donné un échec critique avec des éclairs. Un 20 suivi d’un 9 a déclenché la tempête du flux. C’est le résultat du test Polaris qui détermine l’effet.
 
 En 1.3.1, le décor s’adapte à la place disponible et laisse les faces dégagées. Il peut être réduit ou omis sur un plateau trop petit. Un nouveau lancer public interrompt l’animation précédente. Les cinq sons se terminent en fondu.
 
@@ -195,7 +203,7 @@ En 1.3.1, le décor s’adapte à la place disponible et laisse les faces dégag
 
 Chaque MJ voit le journal une fois par version dans chaque monde. Fermez d’abord celui de Calendaria s’il est ouvert. À la première consultation en 1.3.1, les deux dernières versions sont dépliées. Ensuite, seules les versions manquées le sont. Les joueurs ne reçoivent aucune fenêtre automatique.
 
-Pour relire les notes hors ligne, ouvrez **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu → Journal des modifications** et cliquez sur le numéro souhaité. Seul le lien vers GitHub nécessite Internet.
+Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu → Journal des modifications** et cliquez sur le numéro souhaité. Les notes sont incluses dans le module.
 
 <details>
 <summary>Voir le journal dans Foundry</summary>
