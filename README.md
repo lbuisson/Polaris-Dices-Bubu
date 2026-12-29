@@ -6,11 +6,11 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-**Version 1.3.1** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.3.1) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+**Version 1.4.0** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.0) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
 [Présentation](#présentation-rapide) · [Installation et mise à jour](#installation-et-mise-à-jour) · [Manuel utilisateur](#manuel-utilisateur) · [Journal des modifications](#journal-des-modifications) · [Crédits](#crédits)
 
-**Nouveautés de la 1.3.1** — Le D4 se lit plus facilement au sommet, les 6 et les 9 sont mieux soulignés et les nombres à deux chiffres ressortent davantage. Les cinq effets sont plus courts. Vous pouvez relancer aussitôt.
+**Nouveautés de la 1.4.0** — Le MJ peut réserver les effets aux critiques et aux catastrophes. Chaque participant peut [adapter le volume, la lumière et la durée](#mes-préférences) et [essayer les effets en privé](#tester-les-effets-polaris).
 
 ## Présentation rapide
 
@@ -23,12 +23,12 @@ Personnalisez vos jets dans Foundry VTT avec **dix dés en acier patiné** et **
 | Vous souhaitez… | Accès direct |
 | --- | --- |
 | Préparer une partie en tant que MJ | [Installer](#installation-mj) · [Mettre à jour](#mise-à-jour-mj) · [Activer le son ou les animations](#effets-des-tests-polaris) |
-| Jouer avec vos dés | [Choisir votre finition](#configuration-pj) · [Comparer les huit couleurs](#les-huit-finitions) · [Lire Ω et le D100](#lire-les-dés) · [Après une mise à jour](#mise-à-jour-pj) |
+| Jouer avec vos dés | [Choisir votre finition](#configuration-pj) · [Comparer les huit couleurs](#les-huit-finitions) · [Lire Ω et le D100](#lire-les-dés) · [Mes préférences](#mes-préférences) · [Après une mise à jour](#mise-à-jour-pj) |
 | Résoudre une difficulté | [Dépannage](#dépannage) · [Relire les nouveautés](#journal-du-mj) |
 
 ## Installation et mise à jour
 
-**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. La 1.3.1 a été essayée en jeu avec Dice So Nice! 7.0.1 et Polaris 3.1 en version 0.85.0. Les contrôles avec Dice So Nice! 6.4.6 et 7.0.0 ont été réalisés hors serveur. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
+**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. La 1.4.0 a été essayée en jeu avec Dice So Nice! 7.0.1 et Polaris 3.1 en version 0.85.0. Les contrôles avec Dice So Nice! 6.4.6 et 7.0.0 ont été réalisés hors serveur. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
 
 ### Installation MJ
 
@@ -60,7 +60,7 @@ https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.0.1/module/module.jso
 
 ### Mise à jour MJ
 
-**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.3.1.
+**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.4.0. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
 
 1. Consultez les [notes de publication](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest), prévenez le groupe et sauvegardez le monde hors séance.
 2. Revenez à l’accueil. Dans **Modules**, recherchez **Polaris-Dices-Bubu**, puis choisissez **Vérifier les mises à jour** ou **Mettre à jour**. Si vous prévoyez de passer à Dice So Nice! 7.0.1, mettez d’abord les dés à jour.
@@ -77,7 +77,7 @@ L’identifiant a changé en 1.0.1. Sauvegardez vos données, désactivez `polar
 <details>
 <summary>Installation ou mise à jour manuelle avec le ZIP</summary>
 
-1. Téléchargez [Polaris-Dices-Bubu-1.3.1.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.3.1/Polaris-Dices-Bubu-1.3.1.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.3.1). Les archives **Source code** de GitHub ne contiennent pas le module installable.
+1. Téléchargez [Polaris-Dices-Bubu-1.4.0.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.4.0/Polaris-Dices-Bubu-1.4.0.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.0). Les archives **Source code** de GitHub ne contiennent pas le module installable.
 2. Arrêtez Foundry. En cas de mise à jour, déplacez l’ancien dossier du module hors de `Data/modules` pour le sauvegarder.
 3. Extrayez le ZIP dans `Data/modules/Polaris-Dices-Bubu/`. Le fichier `Data/modules/Polaris-Dices-Bubu/module.json` doit se trouver directement dans ce dossier.
 4. Redémarrez Foundry et vérifiez l’activation des deux modules dans chaque monde.
@@ -170,14 +170,59 @@ Cliquez sur une capture pour l’agrandir. Toutes montrent les mêmes dix dés d
 
 ### Effets des tests Polaris
 
-Dans **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu**, le MJ dispose de deux cases indépendantes. Elles sont **décochées par défaut**. Cliquez sur **Sauvegarder** pour appliquer le choix à tous les participants de ce monde, sans recharger la partie.
+Dans **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu**, le MJ choisit ce que le monde autorise. Les deux cases **Activer les effets visuels** et **Activer les effets sonores** sont indépendantes et décochées par défaut. Le réglage **Fréquence des effets** s’applique aux deux.
 
-- **Activer les effets visuels** ajoute une animation autour du D20. En cas de sensibilité aux flashs, laissez cette option désactivée.
-- **Activer les effets sonores** ajoute un bruitage. Chacun règle son volume dans l’interface de Foundry. Les bruits de roulement se règlent séparément dans Dice So Nice!
+| Mode du MJ | Résultats accompagnés |
+| --- | --- |
+| **Complet** (par défaut) | Les cinq résultats, selon les cases cochées. |
+| **Discret** | Réussite critique, échec critique et catastrophe. |
+| **Désactivé** | Aucun effet. Les deux cases gardent leur valeur. |
 
-![Réglages du MJ avec le journal et les deux cases activées pour la démonstration](docs/captures/1.3.1/reglages-mj.jpg)
+[![Réglages du monde, deux canaux actifs et fréquence complète](docs/captures/1.4.0/monde.jpg)](docs/captures/1.4.0/monde.jpg)
 
-*Les deux effets sont activés sur cette capture de la 1.3.1. Pour garder le son seul, décochez « Activer les effets visuels » et sauvegardez.*
+*Vue du MJ en 1.4.0. Les deux cases ont été activées pour la démonstration.*
+
+Pour réserver les sons aux événements exceptionnels sans aucune animation, cochez uniquement **Activer les effets sonores**, choisissez **Discret** et cliquez sur **Sauvegarder**. Les changements prennent effet sans rechargement.
+
+<details>
+<summary>Repère pour la mise à jour depuis la 1.3.1</summary>
+
+![Anciennes cases du MJ et journal dans la 1.3.1](docs/captures/1.3.1/reglages-mj.jpg)
+
+*Les cases de la 1.3.1 conservent leur valeur en 1.4.0. Le choix de fréquence vient s’y ajouter.*
+
+</details>
+
+### Mes préférences
+
+Dans le même menu, MJ et joueurs disposent chacun de six réglages personnels. Ils sont mémorisés pour votre compte dans ce monde. Aucun ne peut réactiver un effet interdit par le MJ.
+
+| Réglage | Utilisation |
+| --- | --- |
+| **Afficher les effets visuels** | Décochez pour ne garder que les dés. Coché par défaut. |
+| **Écouter les bruitages** | Coché par défaut. Décochez pour couper les effets Polaris. Les sons de roulement se règlent toujours dans Dice So Nice! |
+| **Volume des bruitages (%)** | De 0 à 100 %, en complément du volume de l’interface de Foundry. 100 % correspond au volume de la 1.3.1. |
+| **Intensité visuelle** | Choisissez **Atténuée** pour réduire la lumière et les particules. **Normale** par défaut. |
+| **Réduire les flashs** | Remplace le mouvement par une image fixe en fondu doux. Désactivé par défaut. En cas de sensibilité, vous pouvez couper entièrement les effets visuels. |
+| **Raccourcir les animations** | Réduit la durée visuelle de 40 %. Les bruitages gardent leur durée. Désactivé par défaut. |
+
+[![Préférences du joueur avec volume à 40 %, intensité atténuée et animations courtes en fondu](docs/captures/1.4.0/joueur.jpg)](docs/captures/1.4.0/joueur.jpg)
+
+*Vue du joueur en 1.4.0. Dans cet exemple, seul ce compte utilise un volume de 40 % et des animations plus courtes.*
+
+### Tester les effets Polaris
+
+1. Cliquez sur **Sauvegarder**, puis rouvrez **Paramètres de la partie → Polaris-Dices-Bubu**.
+2. Cliquez sur **Tester les effets Polaris**. Le bandeau indique le mode du monde et vos réglages actifs. Choisissez un résultat disponible pour l’essayer autour du symbole Ω.
+3. Cliquez sur **Arrêter l’aperçu** ou fermez la fenêtre. Vous êtes seul à voir et à entendre l’essai. Il ne crée ni jet ni message.
+
+Si tous les boutons sont grisés, vérifiez la fréquence, les deux cases du MJ et vos préférences. En mode Discret, la réussite et l’échec ordinaires restent grisés.
+
+| Mode Complet | Mode Discret |
+| :---: | :---: |
+| [![Aperçu du léviathan avec les cinq résultats disponibles](docs/captures/1.4.0/leviathan.jpg)](docs/captures/1.4.0/leviathan.jpg) | [![Aperçu du flux avec les deux résultats ordinaires grisés](docs/captures/1.4.0/discret.jpg)](docs/captures/1.4.0/discret.jpg) |
+
+*Captures de la 1.4.0 dans Foundry. Cliquez sur un aperçu pour l’agrandir.*
 
 **Pour tester en partie**
 
@@ -193,20 +238,26 @@ Dans **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu**, le MJ 
 | <img src="docs/captures/1.3.1/eclairs.jpg" width="116" alt="Éclairs bleus autour du D20"> | **Échec critique** · 1,8 s<br>Éclairs bleus<br>Son · tonnerre |
 | <img src="docs/captures/1.3.1/flux.jpg" width="116" alt="Tempête du flux autour du D20"> | **Catastrophe** · 3,2 s<br>Tempête du flux<br>Son · grondement et bulles |
 
-*Captures de la 1.3.1 recadrées autour du dé principal. Cliquez sur une image pour l’agrandir.*
+*Captures de la 1.3.1 recadrées autour du dé principal. Les durées indiquées correspondent aux animations normales. Cliquez sur une image pour l’agrandir.*
 
 **Pourquoi le même Ω peut-il produire deux effets différents ?** Dans la partie de démonstration, avec une chance de 12, un 20 suivi d’un 3 a donné un échec critique avec des éclairs. Un 20 suivi d’un 9 a déclenché la tempête du flux. C’est le résultat du test Polaris qui détermine l’effet.
 
-En 1.3.1, le décor s’adapte à la place disponible et laisse les faces dégagées. Il peut être réduit ou omis sur un plateau trop petit. Un nouveau lancer public interrompt l’animation précédente. Les cinq sons se terminent en fondu.
+Le décor s’adapte à la place disponible et laisse les faces dégagées. Il peut être réduit ou omis sur un plateau trop petit. Un nouveau lancer public interrompt l’animation précédente. Les cinq sons se terminent en fondu.
 
 ### Journal du MJ
 
-Chaque MJ voit le journal une fois par version dans chaque monde. Fermez d’abord celui de Calendaria s’il est ouvert. À la première consultation en 1.3.1, les deux dernières versions sont dépliées. Ensuite, seules les versions manquées le sont. Les joueurs ne reçoivent aucune fenêtre automatique.
+Chaque MJ voit le journal une fois par version dans chaque monde. Fermez d’abord celui de Calendaria s’il est ouvert. À la première consultation, les deux dernières versions sont dépliées. Ensuite, seules les versions manquées le sont. Les joueurs ne reçoivent aucune fenêtre automatique.
 
 Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu → Journal des modifications** et cliquez sur le numéro souhaité. Les notes sont incluses dans le module.
 
 <details>
 <summary>Voir le journal dans Foundry</summary>
+
+![Journal intégré avec la 1.4.0 dépliée](docs/captures/1.4.0/journal.jpg)
+
+*En 1.4.0, après la lecture de la 1.3.1, seule la nouvelle version se déplie.*
+
+**Ancienne présentation en 1.3.1**
 
 ![Journal intégré avec la version 1.3.1 dépliée et le lien vers les notes GitHub](docs/captures/1.3.1/journal-mj.jpg)
 
@@ -220,7 +271,7 @@ Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Param
 | Finitions ou thème absents | Contrôlez les versions et l’activation des deux modules dans ce monde, puis rechargez la partie. |
 | Résultat visible uniquement dans le tchat | Dans les réglages de Dice So Nice!, vérifiez la visibilité des dés. Sélectionnez **Afficher tous les dés** ou **Afficher seulement les miens**. |
 | Un dé garde une autre couleur | Vérifiez les réglages propres au dé, le profil chargé et les couleurs sauvegardées. L’éclairage influe aussi sur le métal et le relief simulé des plaques. |
-| Les dés roulent sans animation ni son Polaris | Vérifiez les cases du MJ, la finition et le type de jet. Le **Jet de test** de Dice So Nice! et `/selfroll` contrôlent l’apparence uniquement. |
+| Les dés roulent sans animation ni son Polaris | Vérifiez la fréquence, les cases du MJ, vos [préférences](#mes-préférences), la finition et le type de jet. Le **Jet de test** de Dice So Nice! et `/selfroll` contrôlent l’apparence uniquement. |
 
 [Signaler un problème](https://github.com/lbuisson/Polaris-Dices-Bubu/issues) en indiquant les versions de Foundry, Dice So Nice!, du module et, si nécessaire, du système Polaris. Précisez le type de jet et joignez une capture sans données privées.
 
@@ -229,6 +280,31 @@ Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Param
 ## Journal des modifications
 
 Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
+
+### 1.4.0 — 29 décembre 2026
+
+**🆕 Nouveautés**
+
+- Le MJ choisit la fréquence des effets. Le mode Complet conserve les cinq résultats. Le mode Discret garde les réussites critiques, les échecs critiques et les catastrophes. Le mode Désactivé suspend les effets sans effacer les réglages.
+- Le bouton **Tester les effets Polaris** ouvre un aperçu personnel sans lancer de dés, sans message dans le tchat et sans diffusion aux autres joueurs.
+
+**🎲 Pour le MJ**
+
+- Dans **Paramètres de la partie → Polaris-Dices-Bubu**, choisissez les effets visuels et sonores autorisés et leur fréquence. Sauvegardez avant d’ouvrir l’aperçu. Les deux cases du monde restent décochées par défaut.
+
+**👤 Pour les joueurs**
+
+- Vous pouvez couper séparément les animations et les bruitages pour votre compte, régler le volume de 0 à 100 %, atténuer la lumière ou raccourcir les animations de 40 %. Le son garde sa durée normale.
+- **Réduire les flashs** remplace les mouvements par une image fixe en fondu. Pour supprimer toute animation du module, décochez **Afficher les effets visuels**. Les restrictions du MJ restent prioritaires.
+
+**🔄 Migration et mise à jour**
+
+- Aucune migration depuis la 1.3.1. Sauvegardez votre monde avant la mise à jour par manifeste, puis rechargez la partie. Le mode Complet respecte les deux cases existantes du MJ. Les finitions et les résultats des jets sont conservés.
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14 et Dice So Nice! 6.4.6 minimum. Les effets en jeu accompagnent les tests simples publics du système Polaris 3.1. Les dix dés restent utilisables sans ce système.
+- Contrôles automatisés avec Foundry 14.371 et Dice So Nice! 6.4.6, 7.0.0 et 7.0.1. Recette en monde isolé avec Dice So Nice! 7.0.1 et Polaris 3.1 en version 0.85.0.
 
 ### 1.3.1 — 28 décembre 2026
 

@@ -50,7 +50,10 @@ def validate(m):
     if number(v) >= (1, 2, 2):
         check(m.get("esmodules") == [NAME + ".mjs", NAME + "-journal.mjs"],
               "Enregistrement des dés ou du journal absent")
-        check(m.get("styles") == [NAME + "-journal.css"], "Style du journal absent")
+        styles = [NAME + "-journal.css"]
+        if number(v) >= (1, 4, 0):
+            styles.append(NAME + "-confort.css")
+        check(m.get("styles") == styles, "Styles du journal ou de l’aperçu incorrects")
     c = m["compatibility"]
     check(c["minimum"] == c["maximum"] == "14" and re.fullmatch(r"14\.\d+", c["verified"]),
           "Revoir la compatibilité Foundry")
