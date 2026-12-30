@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="titre explication">
+<title id="titre">Diagnostic du D20 avec un préréglage différent du choix global</title>
+<desc id="explication">Exemple du joueur qui a choisi Réacteur globalement et un dé standard uniquement pour le D20.</desc>
+<rect width="900" height="340" rx="18" fill="#091e2b"/>
+<g font-family="Arial,sans-serif" fill="#e4f2f5">
+<text x="30" y="36" font-size="16" letter-spacing="2" fill="#a2c6d1">EXEMPLE  /  TESTER LES EFFETS POLARIS</text>
+<text x="30" y="78" fill="#87eded" font-size="25" font-weight="bold">Diagnostic du D20 · Choisir un D20 Polaris</text>
+<path d="M30 98H870" stroke="#426371"/>
+<text x="30" y="135" fill="#b4ced7" font-size="19">Dice So Nice!</text>
+<text x="212" y="135" fill="#e4f2f5" font-size="20">7.1.0 · Dés 3D actifs</text>
+<text x="30" y="177" fill="#b4ced7" font-size="19">Mon D20</text>
+<text x="212" y="177" fill="#ffda91" font-size="20">Autre préréglage · réglage du D20</text>
+<text x="30" y="219" fill="#b4ced7" font-size="19">Monde</text>
+<text x="212" y="219" fill="#e4f2f5" font-size="20">Complet · image autorisée · son des critiques et catastrophes</text>
+<text x="30" y="261" fill="#b4ced7" font-size="19">Mes choix</text>
+<text x="212" y="261" fill="#e4f2f5" font-size="20">avec image · volume 40 %</text>
+<text x="30" y="303" fill="#b4ced7" font-size="19">Sur la table</text>
+<text x="212" y="303" fill="#ffda91" font-size="20">Choisir un D20 Polaris</text>
+</g>
+</svg>

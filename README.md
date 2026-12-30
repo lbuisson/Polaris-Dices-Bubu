@@ -6,11 +6,11 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-**Version 1.6.1** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.6.1) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+**Version 1.6.2** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.6.2) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
 [Présentation](#présentation-rapide) · [Installation et mise à jour](#installation-et-mise-à-jour) · [Manuel utilisateur](#manuel-utilisateur) · [Journal des modifications](#journal-des-modifications) · [Crédits](#crédits)
 
-**Nouveautés de la 1.6.1** — Le sonar et le léviathan accompagnent désormais les [défenses victorieuses au contact](#défense-au-contact).
+**Nouveautés de la 1.6.2** — Le [diagnostic du D20](#diagnostic-du-d20) explique vos réglages d’image et de son. Les [défenses au contact](#défense-au-contact) acceptent une confirmation plus tardive du MJ.
 
 ## Présentation rapide
 
@@ -28,7 +28,7 @@ Personnalisez vos jets dans Foundry VTT avec **19 types de dés en acier patiné
 
 ## Installation et mise à jour
 
-**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. Essais en partie avec Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 3.1 en version 0.88.0. Les contrôles automatisés couvrent Dice So Nice! 6.4.6, 7.0.0, 7.0.1 et 7.1.0. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
+**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. Essais en partie avec Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 3.1 en versions 0.85.0 et 0.88.0. Les contrôles automatisés couvrent Dice So Nice! 6.4.6, 7.0.0, 7.0.1 et 7.1.0. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
 
 ### Installation MJ
 
@@ -60,7 +60,7 @@ https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.1.0/module/module.jso
 
 ### Mise à jour MJ
 
-**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.6.1. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
+**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.6.2. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
 
 1. Consultez les [notes de publication](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest), prévenez le groupe et sauvegardez le monde hors séance.
 2. Revenez à l’accueil. Dans **Modules**, recherchez **Polaris-Dices-Bubu**, puis choisissez **Vérifier les mises à jour** ou **Mettre à jour**. Si vous prévoyez de passer à Dice So Nice! 7.1.0, mettez d’abord les dés à jour.
@@ -77,7 +77,7 @@ L’identifiant a changé en 1.0.1. Sauvegardez vos données, désactivez `polar
 <details>
 <summary>Installation ou mise à jour manuelle avec le ZIP</summary>
 
-1. Téléchargez [Polaris-Dices-Bubu-1.6.1.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.6.1/Polaris-Dices-Bubu-1.6.1.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.6.1). Les archives **Source code** de GitHub ne contiennent pas le module installable.
+1. Téléchargez [Polaris-Dices-Bubu-1.6.2.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.6.2/Polaris-Dices-Bubu-1.6.2.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.6.2). Les archives **Source code** de GitHub ne contiennent pas le module installable.
 2. Arrêtez Foundry. En cas de mise à jour, déplacez l’ancien dossier du module hors de `Data/modules` pour le sauvegarder.
 3. Extrayez le ZIP dans `Data/modules/Polaris-Dices-Bubu/`. Le fichier `Data/modules/Polaris-Dices-Bubu/module.json` doit se trouver directement dans ce dossier.
 4. Redémarrez Foundry et vérifiez l’activation des deux modules dans chaque monde.
@@ -201,7 +201,7 @@ Pour réserver les sons aux événements exceptionnels sans aucune animation, co
 
 L’effet se déclenche quand **la défense arrête l’attaque**. Par exemple, avec une attaque à 4 sur 16 et une défense à 8 sur 10, le sonar apparaît autour du 8. Face à une attaque à 9 sur 16, ce même 8 réussit son test mais perd l’opposition. Il n’y a alors aucun sonar de victoire.
 
-- **Défense demandée à un joueur** — Le module attend la confirmation du système et l’arrêt du D20. Le MJ doit être connecté pour résoudre l’opposition.
+- **Défense demandée à un joueur** — Le module attend la confirmation du système et l’arrêt du D20. Le MJ doit être connecté pour résoudre l’opposition. Après l’arrêt du dé sur votre écran, le module attend jusqu’à trois secondes si le D20 reste visible. À la limite de ce délai, deux joueurs peuvent voir des effets différents. Le verdict du tchat reste le même. Un autre jet public interrompt cette attente.
 - **Attaque et défense sur une même carte** — Le second D20 reçoit l’effet en cas de victoire. Une égalité ou une attaque simultanée ne suffit pas.
 - **Sonar absent** — Vérifiez la fréquence **Complet**, les deux autorisations visuelles du MJ et du joueur, la finition Polaris du D20 et le caractère public du jet. Le réglage des sons seuls ne coupe pas l’image.
 
@@ -252,6 +252,23 @@ Dans le même menu, MJ et joueurs disposent chacun de six réglages personnels. 
 1. Cliquez sur **Sauvegarder**, puis rouvrez **Paramètres de la partie → Polaris-Dices-Bubu**.
 2. Cliquez sur **Tester les effets Polaris**. Le bandeau indique le mode du monde et vos réglages actifs. Choisissez un résultat disponible pour l’essayer autour du symbole Ω.
 3. Cliquez sur **Arrêter l’aperçu** ou fermez la fenêtre. Vous êtes seul à voir et à entendre l’essai. Il ne crée ni jet ni message.
+
+#### Diagnostic du D20
+
+Dans **Tester les effets Polaris**, dépliez **Diagnostic du D20**. Pour une défense gagnée sans effet, commencez par **Mon D20**, puis comparez **Monde** et **Mes choix**. Après avoir sauvegardé un changement, cliquez sur **Actualiser le diagnostic**.
+
+![Exemple de diagnostic avec un D20 standard prioritaire sur la finition globale Polaris](docs/captures/1.6.2/diagnostic.svg)
+
+*Exemple illustré du diagnostic.* Vous avez choisi **Réacteur** pour l’ensemble des dés, mais **Mon D20** indique un autre préréglage. Dans **Modifier mes dés**, cliquez sur le D20, choisissez une finition Polaris pour ce dé et sauvegardez.
+
+| Ce que vous constatez | Que vérifier |
+| --- | --- |
+| L’aperçu fonctionne, le dé en jeu reste silencieux | Vérifiez la visibilité des dés 3D et le préréglage du D20 dans Dice So Nice! Un réglage propre au dé est prioritaire sur le réglage global. |
+| Le sonar manque, le léviathan apparaît | Le mode **Discret** écarte les réussites ordinaires. Pour les voir, le MJ peut choisir **Complet** et autoriser les images. |
+| Vous voyez l’image sans entendre le son | Vérifiez les bruitages du monde, votre case d’écoute, votre volume et celui de l’interface Foundry. |
+| Votre défense a réussi sans arrêter l’attaque | Seul le verdict de l’opposition détermine la victoire. Une égalité ne déclenche aucun effet de défense. |
+
+Le diagnostic lit votre profil de base. Un personnage ou un autre lanceur peut avoir ses propres dés. Aucun historique de jets n’est enregistré par le diagnostic. Les jets privés restent sans effet Polaris.
 
 Chaque bouton indique **Image**, **Son** ou les deux. Si le son est absent, vérifiez l’indication sur le bouton. Le MJ peut l’avoir coupé ou réservé aux critiques et catastrophes. Vos préférences peuvent aussi le couper, y compris avec un volume à zéro.
 
@@ -325,6 +342,37 @@ Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Param
 ## Journal des modifications
 
 Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
+
+### 1.6.2 — 30 décembre 2026
+
+**🆕 Nouveautés**
+
+- Ouvrez Diagnostic du D20 dans Tester les effets Polaris. Vous voyez la finition de votre D20, l’état de Dice So Nice!, les choix du MJ et vos réglages d’image et de son.
+
+**🐛 Corrections**
+
+- Une défense victorieuse au contact peut encore déclencher son effet si le MJ confirme le résultat moins de trois secondes après l’arrêt du D20. Le délai précédent était d’une seconde et demie.
+- Un nouveau jet public interrompt l’attente. Une confirmation répétée ne rejoue ni le sonar ni le léviathan.
+
+**🎲 Pour le MJ**
+
+- En mode Complet, une défense ordinaire gagnée peut déclencher le sonar. En mode Discret, seule une défense critique gagnée déclenche un effet de défense.
+
+**👤 Pour les joueurs**
+
+- Si le D20 a son propre préréglage, vérifiez-le même si votre choix global est Polaris. Sauvegardez vos réglages puis actualisez le diagnostic. Ce contrôle reste personnel et ne lance aucun dé.
+
+**🔄 Migration et mise à jour**
+
+- Aucune migration nécessaire. Sauvegardez le monde, mettez le module à jour par le manifeste puis relancez le monde. Vos finitions et préférences sont conservées.
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14 et Dice So Nice! 6.4.6 minimum. Tests multijoueurs isolés avec Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 0.85.0 et 0.88.0. Contrôles automatisés supplémentaires avec Dice So Nice! 6.4.6, 7.0.0 et 7.0.1.
+
+**⚠️ Problèmes connus**
+
+- Si le dé a disparu ou si la confirmation arrive trop tard, consultez le tchat. Un personnage peut utiliser une apparence différente du profil personnel affiché.
 
 ### 1.6.1 — 30 décembre 2026
 
