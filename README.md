@@ -10,25 +10,25 @@
 
 [Présentation](#présentation-rapide) · [Installation et mise à jour](#installation-et-mise-à-jour) · [Manuel utilisateur](#manuel-utilisateur) · [Journal des modifications](#journal-des-modifications) · [Crédits](#crédits)
 
-**Nouveautés de la 1.4.2** — Un changement de difficulté pendant le lancer ne modifie plus les [effets du test](#effets-des-tests-polaris). Les effets s’arrêtent en quittant la scène. Les [journaux du MJ](#journal-du-mj) s’ouvrent à tour de rôle.
+**Nouveautés de la 1.4.2** — Les neuf dés supplémentaires rejoignent les huit finitions. Un changement de difficulté pendant le lancer ne modifie plus les [effets du test](#effets-des-tests-polaris). Les effets s’arrêtent en quittant la scène. Les [journaux du MJ](#journal-du-mj) s’ouvrent à tour de rôle.
 
 ## Présentation rapide
 
-Personnalisez vos jets dans Foundry VTT avec **dix dés en acier patiné** et **huit finitions**. Chaque joueur choisit sa couleur. Les formes de Dice So Nice! et les résultats des jets sont conservés. Avec le système **Polaris 3.1**, le MJ peut aussi activer des animations et des sons pour les tests simples publics.
+Personnalisez vos jets dans Foundry VTT avec **19 types de dés en acier patiné** et **huit finitions**. Chaque joueur choisit sa couleur. Les formes de Dice So Nice! et les résultats des jets sont conservés. Avec le système **Polaris 3.1**, le MJ peut aussi activer des animations et des sons pour les tests simples publics.
 
-[![Les dix dés en finition Abysses dans l’aperçu de Dice So Nice!](docs/captures/1.3.1/abysses.jpg)](docs/captures/1.3.1/abysses.jpg)
+[![Les 19 types de dés en finition Abysses](docs/captures/1.4.2/famille.webp)](docs/captures/1.4.2/famille.webp)
 
-*Finition Abysses par défaut. Captures du module 1.3.1 réalisées dans un monde de démonstration sous Foundry VTT 14.371 et Dice So Nice! 7.0.1.*
+*Finition Abysses par défaut. Planche assemblée à partir des rendus de Dice So Nice! 7.1.0 sous Foundry VTT 14.371.*
 
 | Vous souhaitez… | Accès direct |
 | --- | --- |
 | Préparer une partie en tant que MJ | [Installer](#installation-mj) · [Mettre à jour](#mise-à-jour-mj) · [Activer le son ou les animations](#effets-des-tests-polaris) |
-| Jouer avec vos dés | [Choisir votre finition](#configuration-pj) · [Comparer les huit couleurs](#les-huit-finitions) · [Lire Ω et le D100](#lire-les-dés) · [Mes préférences](#mes-préférences) · [Après une mise à jour](#mise-à-jour-pj) |
+| Jouer avec vos dés | [Choisir votre finition](#configuration-pj) · [Comparer les huit couleurs](#les-huit-finitions) · [Lire Ω et les grands dés](#lire-les-dés) · [Mes préférences](#mes-préférences) · [Après une mise à jour](#mise-à-jour-pj) |
 | Résoudre une difficulté | [Dépannage](#dépannage) · [Relire les nouveautés](#journal-du-mj) |
 
 ## Installation et mise à jour
 
-**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. Essais en partie avec Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 3.1 en version 0.87.0. Les contrôles automatisés couvrent Dice So Nice! 6.4.6, 7.0.0, 7.0.1 et 7.1.0. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
+**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. Essais en partie avec Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 3.1 en version 0.88.0. Les contrôles automatisés couvrent Dice So Nice! 6.4.6, 7.0.0, 7.0.1 et 7.1.0. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
 
 ### Installation MJ
 
@@ -48,12 +48,12 @@ L’administrateur installe les modules une fois sur le serveur. Le MJ les activ
 5. [Configurez vos propres dés](#configuration-pj) et transmettez le [guide des joueurs](https://github.com/lbuisson/Polaris-Dices-Bubu#configuration-pj) à votre groupe.
 
 <details>
-<summary>Installer précisément la version 7.0.1 de Dice So Nice!</summary>
+<summary>Installer précisément la version 7.1.0 de Dice So Nice!</summary>
 
 Vérifiez d’abord les besoins de vos autres mondes. Dans **Installer un module**, vous pouvez utiliser ce manifeste de Dice So Nice! pour reproduire la configuration testée.
 
 ```text
-https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.0.1/module/module.json
+https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.1.0/module/module.json
 ```
 
 </details>
@@ -63,7 +63,7 @@ https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.0.1/module/module.jso
 **Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.4.2. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
 
 1. Consultez les [notes de publication](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest), prévenez le groupe et sauvegardez le monde hors séance.
-2. Revenez à l’accueil. Dans **Modules**, recherchez **Polaris-Dices-Bubu**, puis choisissez **Vérifier les mises à jour** ou **Mettre à jour**. Si vous prévoyez de passer à Dice So Nice! 7.0.1, mettez d’abord les dés à jour.
+2. Revenez à l’accueil. Dans **Modules**, recherchez **Polaris-Dices-Bubu**, puis choisissez **Vérifier les mises à jour** ou **Mettre à jour**. Si vous prévoyez de passer à Dice So Nice! 7.1.0, mettez d’abord les dés à jour.
 3. Vérifiez le numéro de version, relancez le monde et contrôlez l’activation des deux modules. Le [journal du MJ](#journal-du-mj) présente les nouveautés.
 4. Demandez aux joueurs de recharger la partie. Vérifiez la finition et la lecture du D4 avec `/selfroll 1d4 + 1d20`. Ce jet privé ne déclenche aucun [effet Polaris](#effets-des-tests-polaris).
 
@@ -91,14 +91,18 @@ L’identifiant a changé en 1.0.1. Sauvegardez vos données, désactivez `polar
 Connectez-vous avec votre compte. Le MJ suit les mêmes étapes pour ses propres jets.
 
 1. **Dice So Nice! 7** — Dans la barre latérale, ouvrez **Dice So Nice → Ouvrir la config 3D**. En 6.4.6, passez par **Paramètres → Paramètres de la partie → Dice So Nice! → Modifier mes dés**.
-2. Dans **Apparence**, gardez **All dice** (*Global* selon la version) pour appliquer la même couleur aux dix dés. Cliquez sur un dé dans l’aperçu uniquement si vous souhaitez le personnaliser séparément.
+2. Dans **Apparence**, gardez **All dice** (*Global* selon la version) pour appliquer la même couleur aux 19 types de dés. Cliquez sur un dé dans l’aperçu uniquement si vous souhaitez le personnaliser séparément.
 3. Dans **Préréglages de dés (faces)**, choisissez **Polaris-Dices-Bubu · Abysses** pour reproduire la capture ou sélectionnez une autre [finition](#les-huit-finitions). Dans **Thème**, sélectionnez **Polaris-Dices-Bubu** quelle que soit la finition.
 4. Laissez la texture, le matériau, l’encre et la police suivre le thème. Cliquez sur **Jet de test**, puis sur **Sauvegarder**.
 5. Saisissez `/selfroll 1d4 + 1d20 + 1d100` dans le tchat. Vous seul voyez ce jet. Pour essayer la pièce, utilisez `/selfroll 4dc`.
 
+**Vous ne voyez que dix dés ?** Dans **Apparence**, cochez **Activer la personnalisation des dés supplémentaires** pour afficher les neuf autres dans l’aperçu. Vérifiez le préréglage global puis sauvegardez. Testez par exemple `/r 1d7 + 1d16 + 1d30`. Si un dé garde sa couleur d’origine, vérifiez son réglage individuel avant de modifier le thème global.
+
 [![Modifier mes dés en version 7.0.1 avec le préréglage Abysses et le thème commun Polaris-Dices-Bubu](docs/captures/1.3.1/apparence.jpg)](docs/captures/1.3.1/apparence.jpg)
 
 *Dice So Nice! 7.0.1 avec Polaris-Dices-Bubu 1.3.1. Pour passer du bleu Abysses au vert Émeraude, changez uniquement le préréglage et sauvegardez. Le thème reste commun aux huit finitions. Votre choix reste personnel.*
+
+**Avec Dice So Nice! 7.1.0** — Si les chiffres paraissent petits, essayez le curseur de taille dans l’onglet du plateau de dés (*Dice size*). Le MJ peut choisir une finition par défaut dans **Rôles des dés → Base**. Laissez **Les joueurs peuvent personnaliser ce rôle** coché pour préserver le choix de chacun. Pour les jets interactifs, les dés créés ensemble sont déjà sélectionnés.
 
 ### Mise à jour PJ
 
@@ -153,11 +157,14 @@ Cliquez sur une capture pour l’agrandir. Toutes montrent les mêmes dix dés d
 
 | Dé | Comment lire la face |
 | --- | --- |
-| D2, D4, D6, D8, D12 et D20 | Ω représente le maximum. Sur le D4, lisez le chiffre au sommet. Le trait sous le 6 ou le 9 indique le bas du chiffre. |
+| D2, D3, D4, D5, D6, D7, D8, D12, D14, D16, D20, D24 et D30 | Ω représente le maximum. Sur le D4, lisez le chiffre au sommet. Le trait sous le 6 ou le 9 indique le bas du chiffre. |
 | D10 seul | Ω remplace le 0 imprimé et vaut 10. |
 | D100 et D10 des unités | Le premier indique les dizaines, le second les unités. Ω vaut zéro dans sa colonne. Deux Ω donnent 100. |
+| D1000 et D10000 | Lisez les centaines et les milliers avec les dizaines et les unités. Trois Ω sur le D1000 donnent 1 000, quatre Ω sur le D10000 donnent 10 000. |
 | Pièce DC | Léviathan pour T (0), Ω pour H (1). |
 | Dé Fate DF | − vaut −1, la face vierge vaut 0 et + vaut +1. |
+
+Le D3, le D5 et le D7 utilisent les formes à 6, 10 et 14 faces de Dice So Nice! Chaque valeur est imprimée deux fois. Pour les grands nombres, additionnez les valeurs visibles. Sur un D10000, `4000 + Ω + 20 + 7` donne **4 027**. En cas de jets mélangés, le tchat permet de retrouver chaque résultat.
 
 **Exemples pour le D100** — `30 + Ω` donne **30**, `Ω + 7` donne **7** et `Ω + Ω` donne **100**. Sur un D20, Ω signifie **20**. Le système Polaris détermine ensuite le résultat du test.
 
@@ -287,7 +294,15 @@ Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Param
 
 Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
 
-### 1.4.2 — 29 décembre 2026
+### 1.4.2 — 30 décembre 2026
+
+**🆕 Nouveautés**
+
+- Les D3, D5, D7, D14, D16, D24, D30, D1000 et D10000 adoptent les huit finitions. Les dix dés déjà disponibles gardent leurs marquages.
+
+**👤 Pour les joueurs**
+
+- Pour voir les 19 types, cochez « Activer la personnalisation des dés supplémentaires » dans Apparence de Dice So Nice! Sur les grands dés décimaux, Ω vaut zéro dans sa colonne. Si toutes les colonnes affichent Ω, vous avez obtenu le maximum.
 
 **🐛 Corrections**
 
@@ -305,11 +320,11 @@ Les versions publiées figurent ici de la plus récente à la plus ancienne. Les
 **⚙️ Compatibilité**
 
 - Foundry VTT 14 et Dice So Nice! 6.4.6 minimum. Le système Polaris 3.1 est requis uniquement pour les effets des tests.
-- Essais en monde isolé avec deux MJ et deux joueurs sous Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 3.1 en version 0.87.0. Contrôles automatisés supplémentaires avec Dice So Nice! 6.4.6, 7.0.0 et 7.0.1.
+- Essais en monde isolé avec deux MJ et deux joueurs sous Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 3.1 en version 0.88.0. Contrôles automatisés supplémentaires avec Dice So Nice! 6.4.6, 7.0.0 et 7.0.1.
 
 **⚠️ Problèmes connus**
 
-- Si le système ne fournit aucun seuil final ni difficulté individuelle, les Dés utilisent la difficulté à la création du message. Un changement entre le calcul du test et la création du message reste indétectable.
+- Si le système ne fournit aucun seuil final ni difficulté individuelle, les Dés utilisent la difficulté à la création du message. Pendant cinq secondes après un changement observé, si l’ancienne et la nouvelle difficulté donnent des effets différents, le jet reste silencieux et sans animation. Un changement passé inaperçu ou un message retardé au-delà de ce délai peut encore fausser l’effet. Le résultat du tchat fait foi.
 
 ### 1.4.1 — 29 décembre 2026
 
