@@ -6,11 +6,11 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-**Version 1.5.0** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.5.0) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+**Version 1.6.0** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.6.0) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
 [Présentation](#présentation-rapide) · [Installation et mise à jour](#installation-et-mise-à-jour) · [Manuel utilisateur](#manuel-utilisateur) · [Journal des modifications](#journal-des-modifications) · [Crédits](#crédits)
 
-**Nouveautés de la 1.5.0** — [Jouer en vocal](#jouer-en-vocal) avec les cinq animations et des sons réservés aux moments forts. L’[aperçu personnel](#tester-les-effets-polaris) explique ce que vous verrez et entendrez.
+**Nouveautés de la 1.6.0** — [Des inscriptions plus contrastées](#lire-les-dés) sur neuf types de dés et un ZIP de 124,19 Mo au lieu de 162,44 Mo grâce aux plaques WebP sans perte. Les huit finitions et vos préférences sont conservées.
 
 ## Présentation rapide
 
@@ -60,7 +60,7 @@ https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.1.0/module/module.jso
 
 ### Mise à jour MJ
 
-**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.5.0. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
+**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.6.0. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
 
 1. Consultez les [notes de publication](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest), prévenez le groupe et sauvegardez le monde hors séance.
 2. Revenez à l’accueil. Dans **Modules**, recherchez **Polaris-Dices-Bubu**, puis choisissez **Vérifier les mises à jour** ou **Mettre à jour**. Si vous prévoyez de passer à Dice So Nice! 7.1.0, mettez d’abord les dés à jour.
@@ -77,7 +77,7 @@ L’identifiant a changé en 1.0.1. Sauvegardez vos données, désactivez `polar
 <details>
 <summary>Installation ou mise à jour manuelle avec le ZIP</summary>
 
-1. Téléchargez [Polaris-Dices-Bubu-1.5.0.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.5.0/Polaris-Dices-Bubu-1.5.0.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.5.0). Les archives **Source code** de GitHub ne contiennent pas le module installable.
+1. Téléchargez [Polaris-Dices-Bubu-1.6.0.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.6.0/Polaris-Dices-Bubu-1.6.0.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.6.0). Les archives **Source code** de GitHub ne contiennent pas le module installable.
 2. Arrêtez Foundry. En cas de mise à jour, déplacez l’ancien dossier du module hors de `Data/modules` pour le sauvegarder.
 3. Extrayez le ZIP dans `Data/modules/Polaris-Dices-Bubu/`. Le fichier `Data/modules/Polaris-Dices-Bubu/module.json` doit se trouver directement dans ce dossier.
 4. Redémarrez Foundry et vérifiez l’activation des deux modules dans chaque monde.
@@ -154,6 +154,12 @@ Cliquez sur une capture pour l’agrandir. Toutes montrent les mêmes dix dés d
 </details>
 
 ### Lire les dés
+
+[![Comparaison des inscriptions sur fond clair et sombre](docs/captures/1.6.0/lecture.webp)](docs/captures/1.6.0/lecture.webp)
+
+*Rendus de Dice So Nice! 7.1.0 sous Foundry 14.371, assemblés à la même échelle sur deux fonds.*
+
+Sur un petit écran, ouvrez la planche en grand pour comparer les chiffres. En partie, si les zéros du D10000 se confondent, augmentez la taille des dés dans Dice So Nice! ou lisez le total dans le chat.
 
 | Dé | Comment lire la face |
 | --- | --- |
@@ -311,6 +317,29 @@ Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Param
 ## Journal des modifications
 
 Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
+
+### 1.6.0 — 30 décembre 2026
+
+**🔧 Améliorations**
+
+- Sur le D4, le D7, les D14, D16, D24 et D30, les chiffres argentés se détachent davantage du métal. Le trait sous le 6 et le 9 reste visible.
+- Sur les D100, D1000 et D10000, un contour plus sombre sépare les longues séries de zéros du fond. Ω garde sa valeur habituelle.
+
+**⚡ Performances**
+
+- Les 880 plaques des huit finitions passent au format WebP sans perte. La patine, les coraux et les inserts cyan conservent leurs détails. Le téléchargement est plus léger.
+
+**👤 Pour les joueurs**
+
+- Gardez votre finition et vos réglages sonores. Les inscriptions sont mises à jour dès la reconnexion.
+
+**🔄 Migration et mise à jour**
+
+- Aucune migration nécessaire. Sauvegardez le monde, mettez le module à jour dans Foundry et relancez la partie. En installation manuelle, extrayez le ZIP dans un dossier vide pour éviter de conserver les anciennes plaques PNG.
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14 et Dice So Nice! 6.4.6 minimum. Contrôles sous Foundry 14.371 avec Dice So Nice! 6.4.6, 7.0.0, 7.0.1 et 7.1.0. Les effets des tests publics nécessitent Polaris 3.1.
 
 ### 1.5.0 — 30 décembre 2026
 
