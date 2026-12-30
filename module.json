@@ -1,8 +1,8 @@
 {
   "id": "Polaris-Dices-Bubu",
   "title": "Polaris-Dices-Bubu",
-  "description": "Dix-neuf dés de métal abyssal pour Dice So Nice. Huit finitions de blindage, inserts cyan, oméga et pièce au léviathan. Animations et sons facultatifs pour les tests publics de Polaris 3.1. En vocal, réservez les sons aux critiques et catastrophes.",
-  "version": "1.6.0",
+  "description": "Dix-neuf dés de métal abyssal pour Dice So Nice. Huit finitions de blindage, inserts cyan, oméga et pièce au léviathan. Animations et sons facultatifs pour les tests simples et les défenses victorieuses au contact de Polaris 3.1. En vocal, réservez les sons aux critiques et catastrophes.",
+  "version": "1.6.1",
   "authors": [
     {
       "name": "Laurent Buisson (bubu)"
@@ -31,8 +31,8 @@
   "styles": ["Polaris-Dices-Bubu-journal.css","Polaris-Dices-Bubu-confort.css"],
   "url": "https://github.com/lbuisson/Polaris-Dices-Bubu",
   "manifest": "https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest/download/module.json",
-  "download": "https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.6.0/Polaris-Dices-Bubu-1.6.0.zip",
+  "download": "https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.6.1/Polaris-Dices-Bubu-1.6.1.zip",
   "bugs": "https://github.com/lbuisson/Polaris-Dices-Bubu/issues",
-  "changelog": "https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.6.0",
+  "changelog": "https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.6.1",
   "readme": "https://github.com/lbuisson/Polaris-Dices-Bubu#readme"
 }
