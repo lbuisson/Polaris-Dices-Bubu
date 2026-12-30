@@ -6,11 +6,11 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-**Version 1.4.2** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.2) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+**Version 1.5.0** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.5.0) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
 [Présentation](#présentation-rapide) · [Installation et mise à jour](#installation-et-mise-à-jour) · [Manuel utilisateur](#manuel-utilisateur) · [Journal des modifications](#journal-des-modifications) · [Crédits](#crédits)
 
-**Nouveautés de la 1.4.2** — Les neuf dés supplémentaires rejoignent les huit finitions. Un changement de difficulté pendant le lancer ne modifie plus les [effets du test](#effets-des-tests-polaris). Les effets s’arrêtent en quittant la scène. Les [journaux du MJ](#journal-du-mj) s’ouvrent à tour de rôle.
+**Nouveautés de la 1.5.0** — [Jouer en vocal](#jouer-en-vocal) avec les cinq animations et des sons réservés aux moments forts. L’[aperçu personnel](#tester-les-effets-polaris) explique ce que vous verrez et entendrez.
 
 ## Présentation rapide
 
@@ -60,7 +60,7 @@ https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.1.0/module/module.jso
 
 ### Mise à jour MJ
 
-**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.4.2. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
+**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.5.0. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
 
 1. Consultez les [notes de publication](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest), prévenez le groupe et sauvegardez le monde hors séance.
 2. Revenez à l’accueil. Dans **Modules**, recherchez **Polaris-Dices-Bubu**, puis choisissez **Vérifier les mises à jour** ou **Mettre à jour**. Si vous prévoyez de passer à Dice So Nice! 7.1.0, mettez d’abord les dés à jour.
@@ -77,7 +77,7 @@ L’identifiant a changé en 1.0.1. Sauvegardez vos données, désactivez `polar
 <details>
 <summary>Installation ou mise à jour manuelle avec le ZIP</summary>
 
-1. Téléchargez [Polaris-Dices-Bubu-1.4.2.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.4.2/Polaris-Dices-Bubu-1.4.2.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.4.2). Les archives **Source code** de GitHub ne contiennent pas le module installable.
+1. Téléchargez [Polaris-Dices-Bubu-1.5.0.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.5.0/Polaris-Dices-Bubu-1.5.0.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.5.0). Les archives **Source code** de GitHub ne contiennent pas le module installable.
 2. Arrêtez Foundry. En cas de mise à jour, déplacez l’ancien dossier du module hors de `Data/modules` pour le sauvegarder.
 3. Extrayez le ZIP dans `Data/modules/Polaris-Dices-Bubu/`. Le fichier `Data/modules/Polaris-Dices-Bubu/module.json` doit se trouver directement dans ce dossier.
 4. Redémarrez Foundry et vérifiez l’activation des deux modules dans chaque monde.
@@ -177,7 +177,7 @@ Le D3, le D5 et le D7 utilisent les formes à 6, 10 et 14 faces de Dice So Nice!
 
 ### Effets des tests Polaris
 
-Dans **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu**, le MJ choisit ce que le monde autorise. Les deux cases **Activer les effets visuels** et **Activer les effets sonores** sont indépendantes et décochées par défaut. Le réglage **Fréquence des effets** s’applique aux deux.
+Dans **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu**, le MJ choisit ce que le monde autorise. Les deux cases **Activer les effets visuels** et **Activer les effets sonores** sont indépendantes et décochées par défaut. Le réglage **Fréquence des effets** fixe les résultats autorisés. **Bruitages Polaris** permet de réduire encore les sons.
 
 | Mode du MJ | Résultats accompagnés |
 | --- | --- |
@@ -190,6 +190,22 @@ Dans **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu**, le MJ 
 *Vue du MJ en 1.4.0. Les deux cases ont été activées pour la démonstration.*
 
 Pour réserver les sons aux événements exceptionnels sans aucune animation, cochez uniquement **Activer les effets sonores**, choisissez **Discret** et cliquez sur **Sauvegarder**. Les changements prennent effet sans rechargement.
+
+#### Jouer en vocal
+
+1. Dans **Paramètres de la partie → Polaris-Dices-Bubu**, cochez les deux cases d’effets.
+2. Choisissez **Fréquence des effets → Complet** pour garder les cinq animations.
+3. Réglez **Bruitages Polaris → Critiques et catastrophes seulement** puis cliquez sur **Sauvegarder**. Le changement s’applique à tous les participants sans rechargement.
+
+| Test public | Animation | Bruitage en vocal |
+| --- | --- | --- |
+| Réussite | Balayage sonar | Silence |
+| Réussite critique | Léviathan | Chant de baleine |
+| Échec | Panne | Silence |
+| Échec critique | Éclairs | Décharge électrique |
+| Catastrophe | Tempête du flux | Déferlement |
+
+Pour revenir au fonctionnement précédent, choisissez **Suivre la fréquence des effets** (valeur par défaut). Le mode **Discret** filtre aussi les images ordinaires. Aucun choix de bruitage ne réactive les effets désactivés par le MJ ou par un joueur. Les dés, le tchat, les ambiances et les sons de roulement restent inchangés.
 
 <details>
 <summary>Repère pour la mise à jour depuis la 1.3.1</summary>
@@ -222,6 +238,8 @@ Dans le même menu, MJ et joueurs disposent chacun de six réglages personnels. 
 1. Cliquez sur **Sauvegarder**, puis rouvrez **Paramètres de la partie → Polaris-Dices-Bubu**.
 2. Cliquez sur **Tester les effets Polaris**. Le bandeau indique le mode du monde et vos réglages actifs. Choisissez un résultat disponible pour l’essayer autour du symbole Ω.
 3. Cliquez sur **Arrêter l’aperçu** ou fermez la fenêtre. Vous êtes seul à voir et à entendre l’essai. Il ne crée ni jet ni message.
+
+Chaque bouton indique **Image**, **Son** ou les deux. Si le son est absent, vérifiez l’indication sur le bouton. Le MJ peut l’avoir coupé ou réservé aux critiques et catastrophes. Vos préférences peuvent aussi le couper, y compris avec un volume à zéro.
 
 Si tous les boutons sont grisés, vérifiez la fréquence, les deux cases du MJ et vos préférences. En mode Discret, la réussite et l’échec ordinaires restent grisés.
 
@@ -293,6 +311,30 @@ Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Param
 ## Journal des modifications
 
 Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
+
+### 1.5.0 — 30 décembre 2026
+
+**🆕 Nouveautés**
+
+- Le MJ peut garder les cinq animations et réserver les bruitages aux réussites critiques, aux échecs critiques et aux catastrophes.
+- L’aperçu personnel indique pour chaque résultat si l’image et le son sont actifs. Il précise pourquoi le son est coupé.
+
+**🎲 Pour le MJ**
+
+- Dans Paramètres de la partie → Polaris-Dices-Bubu, activez les deux cases, choisissez Complet puis Bruitages Polaris → Critiques et catastrophes seulement. Sauvegardez. La réussite et l’échec ordinaires gardent leur animation sans couvrir les voix.
+
+**👤 Pour les joueurs**
+
+- Vos préférences et votre volume restent prioritaires pour réduire les effets. Utilisez Tester les effets Polaris pour vérifier votre écoute en privé. Les sons de roulement restent réglables dans Dice So Nice!
+
+**🔄 Migration et mise à jour**
+
+- Aucune migration nécessaire. Sauvegardez le monde, mettez le module à jour et relancez la partie. Le choix par défaut « Suivre la fréquence des effets » conserve le comportement précédent, les finitions et les volumes existants.
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14, Dice So Nice! 6.4.6 minimum. Les animations et bruitages des tests publics nécessitent Polaris 3.1.
+- Recette isolée sous Foundry 14.371 avec Dice So Nice! 7.1.0 et Polaris 0.88.0. Contrôles automatisés avec Dice So Nice! 6.4.6, 7.0.0, 7.0.1 et 7.1.0.
 
 ### 1.4.2 — 30 décembre 2026
 
