@@ -18,7 +18,7 @@ Personnalisez vos jets dans Foundry VTT avec **19 types de dés en acier patiné
 
 [![Les 19 types de dés en finition Abysses](docs/captures/1.4.2/famille.webp)](docs/captures/1.4.2/famille.webp)
 
-*Finition Abysses par défaut. Planche assemblée à partir des rendus de Dice So Nice! 7.1.0 sous Foundry VTT 14.371.*
+*Finition Abysses par défaut. Planche de la 1.4.2 assemblée à partir des rendus de Dice So Nice! 7.1.0 sous Foundry VTT 14.371.*
 
 | Vous souhaitez… | Accès direct |
 | --- | --- |
@@ -29,6 +29,8 @@ Personnalisez vos jets dans Foundry VTT avec **19 types de dés en acier patiné
 ## Installation et mise à jour
 
 **Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. Essais en partie avec Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 3.1 en versions 0.85.0 et 0.88.0. Les contrôles automatisés couvrent Dice So Nice! 6.4.6, 7.0.0, 7.0.1 et 7.1.0. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
+
+**Contrôle après installation ou mise à jour.** Ouvrez [Tester les effets Polaris](#tester-les-effets-polaris) avec le compte qui lancera les dés. Dépliez **Diagnostic du D20**. Chaque joueur peut vérifier sa finition sans lancer de dé ni publier de message. Pour observer une défense, passez ensuite à un [test public au contact](#défense-au-contact).
 
 ### Installation MJ
 
@@ -107,6 +109,12 @@ Connectez-vous avec votre compte. Le MJ suit les mêmes étapes pour ses propres
 ### Mise à jour PJ
 
 Rechargez la page après la mise à jour du serveur. Depuis la 1.1.0, votre finition est conservée. L’ancien préréglage de la 1.0.1 correspond au bleu **Abysses**. Si vous venez de la 1.0.0, reprenez la [configuration PJ](#configuration-pj).
+
+### Vérifier son premier jet
+
+1. **Joueur** — Après avoir sauvegardé votre finition, comparez **Mon D20** à votre choix global. Si seul le D20 garde son ancienne apparence, modifiez ce dé dans **Modifier mes dés**, puis actualisez le diagnostic.
+2. **MJ** — Pour essayer le sonar avec Polaris 3.1, activez les effets visuels et choisissez **Complet**. Le joueur doit aussi autoriser l’image sur son poste.
+3. **À la table** — Résolvez une défense au contact en public. Attendez la confirmation avant de relancer. Une réussite qui perd l’opposition ne déclenche pas le sonar. Si deux écrans diffèrent, retenez le verdict du chat.
 
 ### Les huit finitions
 
@@ -312,8 +320,12 @@ Chaque MJ voit le journal une fois par version dans chaque monde. Si plusieurs m
 
 Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu → Journal des modifications** et cliquez sur le numéro souhaité. Les notes sont incluses dans le module.
 
+![Fenêtre du MJ avec le diagnostic du D20 et la correction des défenses au contact](docs/captures/1.6.2/journal-mj.jpg)
+
+*Foundry VTT 14.371 · Dés 1.6.2. Le MJ peut relire les changements pendant la partie. Fermez la fenêtre pour passer au journal suivant.*
+
 <details>
-<summary>Voir le journal dans Foundry</summary>
+<summary>Anciennes présentations du journal en 1.4.0 et 1.3.1</summary>
 
 ![Journal intégré avec la 1.4.0 dépliée](docs/captures/1.4.0/journal.jpg)
 
