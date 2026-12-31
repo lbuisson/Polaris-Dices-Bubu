@@ -6,15 +6,15 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-**Version 1.6.2** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.6.2) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+**Version 1.7.0** · [Notes de version](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.7.0) · [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
 [Présentation](#présentation-rapide) · [Installation et mise à jour](#installation-et-mise-à-jour) · [Manuel utilisateur](#manuel-utilisateur) · [Journal des modifications](#journal-des-modifications) · [Crédits](#crédits)
 
-**Nouveautés de la 1.6.2** — Le [diagnostic du D20](#diagnostic-du-d20) explique vos réglages d’image et de son. Les [défenses au contact](#défense-au-contact) acceptent une confirmation plus tardive du MJ.
+**Nouveautés de la 1.7.0** — Dans une [opposition publique](#oppositions-publiques), un seul effet désigne le vainqueur, même lorsqu’un autre joueur répond plus tard.
 
 ## Présentation rapide
 
-Personnalisez vos jets dans Foundry VTT avec **19 types de dés en acier patiné** et **huit finitions**. Chaque joueur choisit sa couleur. Les formes de Dice So Nice! et les résultats des jets sont conservés. Avec le système **Polaris 3.1**, le MJ peut aussi activer des animations et des sons pour les tests simples publics et les défenses victorieuses au contact.
+Personnalisez vos jets dans Foundry VTT avec **19 types de dés en acier patiné** et **huit finitions**. Chaque joueur choisit sa couleur. Les formes de Dice So Nice! et les résultats des jets sont conservés. Avec le système **Polaris 3.1**, le MJ peut aussi activer des animations et des sons pour les tests simples publics, les oppositions de compétences et les défenses victorieuses au contact.
 
 [![Les 19 types de dés en finition Abysses](docs/captures/1.4.2/famille.webp)](docs/captures/1.4.2/famille.webp)
 
@@ -28,7 +28,7 @@ Personnalisez vos jets dans Foundry VTT avec **19 types de dés en acier patiné
 
 ## Installation et mise à jour
 
-**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. Essais en partie avec Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 3.1 en versions 0.85.0 et 0.88.0. Les contrôles automatisés couvrent Dice So Nice! 6.4.6, 7.0.0, 7.0.1 et 7.1.0. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
+**Prérequis** — Foundry VTT 14 et [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/) 6.4.6 minimum. Essais en partie avec Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 3.1 en versions 0.85.0, 0.88.0 et 0.89.0. Les contrôles automatisés couvrent Dice So Nice! 6.4.6, 7.0.0, 7.0.1 et 7.1.0. Le système Polaris 3.1 est facultatif pour les dés et indispensable pour les cinq effets.
 
 **Contrôle après installation ou mise à jour.** Ouvrez [Tester les effets Polaris](#tester-les-effets-polaris) avec le compte qui lancera les dés. Dépliez **Diagnostic du D20**. Chaque joueur peut vérifier sa finition sans lancer de dé ni publier de message. Pour observer une défense, passez ensuite à un [test public au contact](#défense-au-contact).
 
@@ -62,7 +62,7 @@ https://gitlab.com/riccisi/foundryvtt-dice-so-nice/-/raw/7.1.0/module/module.jso
 
 ### Mise à jour MJ
 
-**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.6.2. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
+**Depuis la 1.0.1 ou une version ultérieure**, utilisez la mise à jour habituelle. Le manifeste reste le même. Aucune migration des données du monde n’est nécessaire pour la 1.7.0. Depuis la 1.3.1, les cases du MJ et les finitions sont conservées. La fréquence initiale est **Complet**.
 
 1. Consultez les [notes de publication](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/latest), prévenez le groupe et sauvegardez le monde hors séance.
 2. Revenez à l’accueil. Dans **Modules**, recherchez **Polaris-Dices-Bubu**, puis choisissez **Vérifier les mises à jour** ou **Mettre à jour**. Si vous prévoyez de passer à Dice So Nice! 7.1.0, mettez d’abord les dés à jour.
@@ -79,7 +79,7 @@ L’identifiant a changé en 1.0.1. Sauvegardez vos données, désactivez `polar
 <details>
 <summary>Installation ou mise à jour manuelle avec le ZIP</summary>
 
-1. Téléchargez [Polaris-Dices-Bubu-1.6.2.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.6.2/Polaris-Dices-Bubu-1.6.2.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.6.2). Les archives **Source code** de GitHub ne contiennent pas le module installable.
+1. Téléchargez [Polaris-Dices-Bubu-1.7.0.zip](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/download/v1.7.0/Polaris-Dices-Bubu-1.7.0.zip) depuis la [publication officielle du module](https://github.com/lbuisson/Polaris-Dices-Bubu/releases/tag/v1.7.0). Les archives **Source code** de GitHub ne contiennent pas le module installable.
 2. Arrêtez Foundry. En cas de mise à jour, déplacez l’ancien dossier du module hors de `Data/modules` pour le sauvegarder.
 3. Extrayez le ZIP dans `Data/modules/Polaris-Dices-Bubu/`. Le fichier `Data/modules/Polaris-Dices-Bubu/module.json` doit se trouver directement dans ce dossier.
 4. Redémarrez Foundry et vérifiez l’activation des deux modules dans chaque monde.
@@ -204,6 +204,26 @@ Dans **Paramètres → Paramètres de la partie → Polaris-Dices-Bubu**, le MJ 
 *Vue du MJ en 1.4.0. Les deux cases ont été activées pour la démonstration.*
 
 Pour réserver les sons aux événements exceptionnels sans aucune animation, cochez uniquement **Activer les effets sonores**, choisissez **Discret** et cliquez sur **Sauvegarder**. Les changements prennent effet sans rechargement.
+
+#### Oppositions publiques
+
+**Qui a gagné ?** Dans une opposition de compétences, Polaris départage les deux tests. Avec les effets activés en mode **Complet**, une victoire ordinaire déclenche le sonar et une victoire critique fait apparaître le léviathan. En mode **Discret**, seule la victoire critique est signalée.
+
+| Situation | Ce que vous voyez |
+| --- | --- |
+| Les deux jets figurent sur une seule carte | Un seul effet autour du D20 du vainqueur, même si le perdant a dû lancer un dé supplémentaire. |
+| Vous invitez un autre joueur à répondre | Aucun effet à l’invitation. Après sa réponse et la confirmation de Polaris, le signal entoure son D20 s’il gagne. Si vous gagnez, **Premier jet** apparaît en haut du plateau. |
+| Égalité, deux échecs, annulation, jet privé ou aveugle | Aucun signal de victoire. |
+
+![Sonar portant la mention Premier jet](docs/captures/1.7.0/premier-jet.webp)
+
+*Signal du premier jet gagnant. Calque de l’animation capturé pendant une opposition entre deux joueurs sous Foundry 14.371 et Polaris 0.88.0.*
+
+**Exemple.** Un éclaireur obtient 8 en Perception et un garde 4 en Discrétion. Les deux tests réussissent. Si Polaris donne la victoire à l’éclaireur, seul son succès est signalé. Le même principe vaut pour une négociation face à une intimidation ou une opposition de pilotage publique.
+
+**MJ** — Gardez un MJ connecté pour les réponses entre joueurs. Les choix d’image et de son habituels s’appliquent. Les effets ne changent ni les marges ni les résultats. Les attaques et les défenses suivent leurs propres règles ci-dessous.
+
+**Joueurs** — Attendez la résolution avant de relancer. Si un autre jet intervient, si le dé disparaît ou si la confirmation arrive plus de trois secondes après son arrêt, l’effet peut être absent. Le délai se mesure sur chaque écran après l’arrêt local du dé. Les effets peuvent donc différer entre joueurs. Le tchat fait foi.
 
 #### Défense au contact
 
@@ -354,6 +374,33 @@ Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Param
 ## Journal des modifications
 
 Les versions publiées figurent ici de la plus récente à la plus ancienne. Les fiches GitHub de 1.0.1 et 1.0.0 ont été retirées. Pour ces deux versions, la date indiquée est celle du dépôt public dans Git. La date exacte de publication n’est plus vérifiable. Les essais et versions candidates sont exclus.
+
+### 1.7.0 — 31 décembre 2026
+
+**🆕 Nouveautés**
+
+- Un seul effet signale la victoire dans une opposition publique de compétences. Le sonar accompagne une réussite ordinaire et le léviathan une réussite critique.
+- Sur une carte commune, le signal entoure le D20 gagnant. Lorsqu’un autre joueur répond, la mention « Premier jet » en haut du plateau indique que le demandeur a gagné.
+
+**🎲 Pour le MJ**
+
+- Les réglages actuels d’image, de son et de fréquence s’appliquent. En mode Discret, seule une victoire critique est signalée. Gardez un MJ connecté pour confirmer les réponses entre joueurs.
+
+**👤 Pour les joueurs**
+
+- Attendez la réponse et la fin des jets. Les égalités, doubles échecs, annulations, jets privés ou aveugles restent sans effet de victoire.
+
+**🔄 Migration et mise à jour**
+
+- Aucune migration nécessaire. Les préférences, les huit finitions et les résultats des jets sont conservés.
+
+**⚙️ Compatibilité**
+
+- Foundry VTT 14 et Dice So Nice! 6.4.6 minimum. Tests en partie avec Foundry 14.371, Dice So Nice! 7.1.0 et Polaris 0.85.0 et 0.88.0. Contrôles automatisés avec Dice So Nice! 6.4.6, 7.0.0 et 7.0.1. Les dés restent utilisables sans ce système.
+
+**⚠️ Problèmes connus**
+
+- Si le verdict arrive plus de trois secondes après l’arrêt du dé, si un nouveau lancer intervient ou si la carte ne permet pas de confirmer la victoire, consultez le tchat.
 
 ### 1.6.2 — 30 décembre 2026
 
