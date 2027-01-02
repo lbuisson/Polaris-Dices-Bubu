@@ -114,7 +114,8 @@ Rechargez la page après la mise à jour du serveur. Depuis la 1.1.0, votre fini
 
 1. **Joueur** — Après avoir sauvegardé votre finition, comparez **Mon D20** à votre choix global. Si seul le D20 garde son ancienne apparence, modifiez ce dé dans **Modifier mes dés**, puis actualisez le diagnostic.
 2. **MJ** — Pour essayer le sonar avec Polaris 3.1, activez les effets visuels et choisissez **Complet**. Le joueur doit aussi autoriser l’image sur son poste.
-3. **À la table** — Résolvez une défense au contact en public. Attendez la confirmation avant de relancer. Une réussite qui perd l’opposition ne déclenche pas le sonar. Si deux écrans diffèrent, retenez le verdict du chat.
+3. **À deux joueurs en 1.7.0** — Lancez une [opposition publique de compétences](#oppositions-publiques) et invitez le second joueur à répondre. L’invitation reste silencieuse. Attendez la réponse et comparez le signal au vainqueur indiqué dans le chat.
+4. **Au contact** — Résolvez une défense en public. Attendez la confirmation avant de relancer. Une réussite qui perd l’opposition ne déclenche pas le sonar. Si deux écrans diffèrent, retenez le verdict du chat.
 
 ### Les huit finitions
 
@@ -217,7 +218,9 @@ Pour réserver les sons aux événements exceptionnels sans aucune animation, co
 
 ![Sonar portant la mention Premier jet](docs/captures/1.7.0/premier-jet.webp)
 
-*Signal du premier jet gagnant. Calque de l’animation capturé pendant une opposition entre deux joueurs sous Foundry 14.371 et Polaris 0.88.0.*
+*Dés 1.7.0 · Calque capturé sous Foundry 14.371 et Polaris 0.88.0. Dans cet essai, le premier joueur obtient 8 et son adversaire répond avec 4. Le sonar indique que le premier joueur a gagné.*
+
+**Pourquoi le sonar apparaît-il en haut de l’écran ?** Au moment de la réponse, le premier D20 peut déjà avoir disparu. Le libellé **Premier jet** désigne alors le joueur qui avait lancé l’invitation. Sur une carte commune, cherchez plutôt le signal autour du dé gagnant.
 
 **Exemple.** Un éclaireur obtient 8 en Perception et un garde 4 en Discrétion. Les deux tests réussissent. Si Polaris donne la victoire à l’éclaireur, seul son succès est signalé. Le même principe vaut pour une négociation face à une intimidation ou une opposition de pilotage publique.
 
@@ -365,6 +368,7 @@ Pour relire les notes dans le monde, même sans accès à GitHub, ouvrez **Param
 | Finitions ou thème absents | Contrôlez les versions et l’activation des deux modules dans ce monde, puis rechargez la partie. |
 | Résultat visible uniquement dans le tchat | Dans les réglages de Dice So Nice!, vérifiez la visibilité des dés. Sélectionnez **Afficher tous les dés** ou **Afficher seulement les miens**. |
 | Un dé garde une autre couleur | Vérifiez les réglages propres au dé, le profil chargé et les couleurs sauvegardées. L’éclairage influe aussi sur le métal et le relief simulé des plaques. |
+| L’invitation reste silencieuse | Attendez le verdict dans le chat. Une égalité ou deux échecs restent silencieux. En mode **Discret**, seule une victoire critique déclenche un effet d’opposition. |
 | Les dés roulent sans animation ni son Polaris | Vérifiez la fréquence, les cases du MJ, vos [préférences](#mes-préférences), la finition et le type de jet. Le **Jet de test** de Dice So Nice! et `/selfroll` contrôlent l’apparence uniquement. |
 
 [Signaler un problème](https://github.com/lbuisson/Polaris-Dices-Bubu/issues) en indiquant les versions de Foundry, Dice So Nice!, du module et, si nécessaire, du système Polaris. Précisez le type de jet et joignez une capture sans données privées.
